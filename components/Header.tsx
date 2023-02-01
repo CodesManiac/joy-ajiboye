@@ -1,7 +1,13 @@
 import React from 'react';
+import Navbar from './Navbar';
 
 const Header = () => {
-  return <></>;
+  return (
+    <>
+      <Navbar />
+      <section></section>
+    </>
+  );
 };
 
 export default Header;

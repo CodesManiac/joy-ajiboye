@@ -7,7 +7,8 @@ module.exports = {
   ],
   theme: {
     colors: {
-      primary: '#34275d',
+      primary: '#1B0044',
+      secondary: '#9153F4',
       dark: '#1b1b1b',
       white: '#ffffff',
       red: '#ff0000',
@@ -18,7 +19,7 @@ module.exports = {
     },
     extend: {
       backgroundImage: {
-        'main-background': 'linear-gradient(135deg, #34275d 0%, #1b1b1b 100%)',
+        'main-background': 'linear-gradient(180deg, #1B0044 0%, #1b1b1b 100%)',
         'gradient-to-b':
           'linear-gradient(to bottom,rgba(20,20,20,0) 0,rgba(20,20,20,.15) 15%,rgba(20,20,20,.35) 29%,rgba(20,20,20,.58) 44%,#141414 68%,#141414 100%);',
       },
