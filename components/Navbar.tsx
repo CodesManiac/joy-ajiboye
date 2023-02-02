@@ -26,10 +26,10 @@ const Navbar = () => {
   }, []);
 
   return (
-    <nav
+    <header
       className={`${
-        isScrolled && 'bg-main-background'
-      } flex justify-between items-center p-6 sticky`}
+        isScrolled && 'bg-primary shadow-lg'
+      } container mx-auto px-12 flex justify-between items-center py-6 sticky`}
     >
       <h1 className='bg-clip-text font-bold text-xl text-transparent bg-gradient-to-r from-[#ea4996] to-[#8d56f4]'>
         JA
@@ -74,7 +74,7 @@ const Navbar = () => {
           </a>
         ))}
       </ul>
-    </nav>
+    </header>
   );
 };
 
