@@ -12,11 +12,13 @@ module.exports = {
       purple: '#8E05C2',
       dark: '#1b1b1b',
       white: '#ffffff',
+      offWhite: '#ccdef6',
       red: '#ff0000',
       transparent: 'transparent',
     },
     fontFamily: {
       Montserrat: ['Montserrat', 'sans-serif'],
+      MarkPro: ['Mark Pro', 'sans-serif'],
     },
     extend: {
       backgroundImage: {

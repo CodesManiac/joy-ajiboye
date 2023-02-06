@@ -2,6 +2,7 @@ import type { NextPage } from 'next';
 import Head from 'next/head';
 import Image from 'next/image';
 import Header from '../components/Header';
+import Hero from '../components/Hero';
 
 const Home: NextPage = () => {
   return (
@@ -13,7 +14,9 @@ const Home: NextPage = () => {
 
       <Header />
 
-      <main className='relative pl-4 md:pb-24 lg:space-y-24 lg:pl-16'></main>
+      <main className='container mx-auto px-12'>
+        <Hero />
+      </main>
     </div>
   );
 };

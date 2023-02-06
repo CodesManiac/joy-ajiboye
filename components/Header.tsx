@@ -29,7 +29,7 @@ const Header = () => {
     <header
       className={`${
         isScrolled && 'bg-primary shadow-lg'
-      } container mx-auto px-12 flex justify-between items-center py-6 sticky`}
+      } container mx-auto px-12 flex justify-between items-center py-6 font-Montserrat sticky`}
     >
       <h1 className='bg-clip-text font-bold text-xl text-transparent bg-gradient-to-r from-[#ea4996] to-[#8d56f4]'>
         JA
