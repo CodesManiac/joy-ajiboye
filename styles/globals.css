@@ -1,9 +1,18 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap');
+@font-face {
+    font-family: "Mark Pro";
+    src: url("../public/fonts/MarkPro-Heavy.woff") format("woff");
+    font-weight: 900;
+    font-style: normal;
+    font-display: swap;
+  }
 @layer base{
     body{
-        font-family: 'Montserrat', sans-serif;
+        
         @apply  bg-primary text-white !scrollbar-thin !scrollbar-track-transparent !scrollbar-thumb-secondary;
     }
     header {
