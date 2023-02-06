@@ -39,7 +39,7 @@ const Header = () => {
           <a
             key={data.id}
             href={data.url}
-            className='py-2 px-4 last:border last:border-secondary last:rounded-lg font-semibold hover:-translate-y-1 hover:scale-110 hover:bg-purple hover:text-white duration-300'
+            className='py-2 px-4  last:border last:border-secondary last:rounded-lg font-semibold hover:rounded-lg hover:-translate-y-1 hover:scale-110 hover:bg-purple hover:text-white duration-300'
           >
             {data.title}
           </a>
@@ -51,13 +51,13 @@ const Header = () => {
       <ul
         className={
           nav
-            ? 'fixed flex flex-col z-40 right-0 top-0 w-4/5  p-8 space-y-5 bg-white rounded-l-2xl ease-in-out duration-500'
+            ? 'fixed flex flex-col right-0 top-0 w-3/5 h-full p-8 space-y-5 bg-primary rounded-l-2xl ease-in-out duration-500'
             : 'ease-in-out duration-500 fixed -right-full'
         }
       >
-        <div className='flex justify-end cursor-pointer'>
+        <div className='flex justify-end'>
           {' '}
-          <CloseCircle size='24' color='#441890' onClick={handleNavSwitch} />
+          <CloseCircle size='24' color='#ffffff' onClick={handleNavSwitch} />
         </div>
         {headerData.map((data) => (
           <a
@@ -66,9 +66,7 @@ const Header = () => {
             onClick={() => {
               handleNavSwitch();
             }}
-            target={'_blank'}
-            rel='noreferrer noopener'
-            className='py-2 px-4 rounded-lg font-semibold hover:-translate-y-1 hover:scale-110 hover:bg-dark duration-300'
+            className='py-2 px-4 last:text-center last:border last:border-secondary last:rounded-lg font-semibold hover:rounded-lg hover:-translate-y-1 hover:scale-110 hover:bg-purple hover:text-white duration-300'
           >
             {data.title}
           </a>
