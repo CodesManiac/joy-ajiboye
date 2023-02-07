@@ -52,7 +52,7 @@ const Header = () => {
         className={
           nav
             ? 'fixed flex flex-col right-0 top-0 w-3/5 h-full p-8 space-y-5 bg-primary rounded-l-2xl ease-in-out duration-500'
-            : 'ease-in-out duration-500 fixed -right-full'
+            : 'ease-in-out duration-500 fixed hidden'
         }
       >
         <div className='flex justify-end'>
