@@ -39,6 +39,7 @@ const Header = () => {
           <a
             key={data.id}
             href={data.url}
+            target={data.target}
             className='py-2 px-4  last:border last:border-secondary last:rounded-lg font-semibold hover:rounded-lg hover:-translate-y-1 hover:scale-110 hover:bg-purple hover:text-white duration-300'
           >
             {data.title}
