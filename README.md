@@ -26,4 +26,4 @@ pnpm create next-app --example with-tailwindcss with-tailwindcss-app
 
 Deploy it to the cloud with [Vercel](https://vercel.com/new?utm_source=github&utm_medium=readme&utm_campaign=next-example) ([Documentation](https://nextjs.org/docs/deployment)).
 
-[![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=codesmaniac)](https://github.com/anuraghazra/github-readme-stats)
+[![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=codesmaniac&count_private=true&show_icons=true&theme=radical)](https://github.com/anuraghazra/github-readme-stats)
