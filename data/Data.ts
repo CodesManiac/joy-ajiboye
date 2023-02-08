@@ -2,6 +2,7 @@ interface HeaderType {
     id: number;
     title: string;
     url: string;
+    target: string;
 }
 
 
@@ -10,25 +11,34 @@ export const headerData: HeaderType[] = [
         id: 1,
         title: 'About',
         url: '/',
+        target: '_parent',
+
     },
     {
         id: 2,
         title: 'Experience',
         url: '/',
+        target: '_parent',
+
     },
     {
         id: 3,
         title: 'Work',
         url: '/',
+        target: '_parent',
+
     },
     {
         id: 4,
         title: 'Contact',
         url: '/',
+        target: '_parent',
+
     },
     {
         id: 5,
-        title: 'Resume',
-        url: '/',
+        title: 'View my resume',
+        url: 'https://rb.gy/3kxgib',
+        target: '_blank',
     },
 ];
