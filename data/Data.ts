@@ -6,6 +6,7 @@ interface HeaderType {
 }
 
 
+
 export const headerData: HeaderType[] = [
     {
         id: 1,
@@ -42,3 +43,6 @@ export const headerData: HeaderType[] = [
         target: '_blank',
     },
 ];
+
+export const frontendTechnologies: string[] = ['JavaScript', 'React.js', 'Redux/Redux toolkit', 'Chakra UI', 'Next.js', 'TypeScript', 'HTML5', 'CSS3', 'SASS', 'Tailwind CSS', 'Jest'];
+export const otherTechnologies: string[] = ['NodeJs', 'ExpressJs', 'PostgreSQL', 'AWS', 'Visual Studio Code', 'Git(Github)', 'Microsoft Teams', 'Azure Devops', 'Hostinger', 'Heroku', 'Vercel'];
