@@ -8,7 +8,7 @@ const Hero = () => {
         Hi, my name is
       </h1>
       <h1 className='font-MarkPro text-5xl md:text-6xl mb-14'>Joy Ajiboye.</h1>
-      <h1 className='text-3xl md:text-5xl font-semibold text-offWhite mb-10'>
+      <h1 className='text-3xl md:text-5xl font-semibold text-offWhite mb-10 lg:leading-normal'>
         A<span className='text-purple font-MarkPro'> Software Engineer </span>
         with a curious personality and I enjoy working more on{' '}
         <span className='text-purple font-MarkPro '>frontend development.</span>

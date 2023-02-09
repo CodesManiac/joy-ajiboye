@@ -3,8 +3,8 @@ import { frontendTechnologies, otherTechnologies } from '../data/Data';
 
 const About = () => {
   return (
-    <section className='flex flex-col  min-h-screen py-14 text-offWhite'>
-      <h1 className='font-semibold text-2xl mb-6 md:text-3xl md:mb-8 text-center'>
+    <section className='flex flex-col  min-h-screen py-7 md:py-14 text-offWhite'>
+      <h1 className='font-semibold text-2xl mt-10 mb-6 md:text-3xl md:mb-8 text-center md:mt-20'>
         About me
       </h1>
       <div className='flex flex-col-reverse lg:flex-row justify-between py-10'>
@@ -44,7 +44,7 @@ const About = () => {
           </ul>
         </div>
         <div className='w-full lg:w-2/5'>
-          <div className='opacity-50 hover:opacity-100 cursor-pointer grid place-content-center'>
+          <div className='opacity-50 hover:opacity-100 cursor-pointer grid place-content-center pb-8 lg:pb-0'>
             <img
               src='assets/profile.jpg'
               alt='Joy Ajiboye'
