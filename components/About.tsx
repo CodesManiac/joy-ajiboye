@@ -1,0 +1,60 @@
+import React from 'react';
+import { frontendTechnologies, otherTechnologies } from '../data/Data';
+
+const About = () => {
+  return (
+    <section className='flex flex-col  min-h-screen py-14 text-offWhite'>
+      <h1 className='font-semibold text-2xl mb-6 md:text-3xl md:mb-8 text-center'>
+        About me
+      </h1>
+      <div className='flex flex-col-reverse lg:flex-row justify-between py-10'>
+        <div className='w-full lg:w-3/5'>
+          <p className='mb-6'>
+            I am a passionate Software Engineer with a curious personality who
+            enjoys working more on frontend development, specifically on
+            products that positively impact people's lives and businesses.{' '}
+          </p>
+          <p className='mb-6'>
+            {' '}
+            I have three years of experience building scalable web applications
+            using modern technologies.
+          </p>
+          <hr className='border-2 border-secondary duration-500 w-4/5 mb-4' />
+
+          <p className='text-purple'> My frontend stack includes:</p>
+          <ul className='grid grid-cols-1 md:grid-cols-2 list-disc marker:text-secondary p-8'>
+            {frontendTechnologies.map((tech) => (
+              <li key={tech} className='mb-2 '>
+                {tech}
+              </li>
+            ))}
+          </ul>
+          <hr className='border-2 border-secondary duration-500 w-4/5 mb-4' />
+
+          <p className='text-purple'>
+            {' '}
+            Here are some other technologies and tools I use
+          </p>
+          <ul className='grid grid-cols-1 md:grid-cols-2 list-disc marker:text-secondary p-8'>
+            {otherTechnologies.map((tech) => (
+              <li key={tech} className='mb-2 '>
+                {tech}
+              </li>
+            ))}
+          </ul>
+        </div>
+        <div className='w-full lg:w-2/5'>
+          <div className='opacity-50 hover:opacity-100 cursor-pointer grid place-content-center'>
+            <img
+              src='assets/profile.jpg'
+              alt='Joy Ajiboye'
+              className='w-[250px] rounded-lg'
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+};
+
+export default About;
