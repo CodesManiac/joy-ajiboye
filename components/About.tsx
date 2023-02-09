@@ -3,7 +3,7 @@ import { frontendTechnologies, otherTechnologies } from '../data/Data';
 
 const About = () => {
   return (
-    <section className='flex flex-col  min-h-screen py-7 md:py-14 text-offWhite'>
+    <section className=' min-h-screen py-7 md:py-14 text-offWhite'>
       <h1 className='font-semibold text-2xl mt-10 mb-6 md:text-3xl md:mb-8 text-center md:mt-20'>
         About me
       </h1>

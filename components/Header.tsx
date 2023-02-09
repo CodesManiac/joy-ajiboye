@@ -64,6 +64,7 @@ const Header = () => {
           <a
             key={data.id}
             href={data.url}
+            target={data.target}
             onClick={() => {
               handleNavSwitch();
             }}
