@@ -2,6 +2,7 @@ import type { NextPage } from 'next';
 import Head from 'next/head';
 import Image from 'next/image';
 import About from '../components/About';
+import Experience from '../components/experience';
 import Header from '../components/Header';
 import Hero from '../components/Hero';
 
@@ -18,6 +19,7 @@ const Home: NextPage = () => {
       <main className='container mx-auto px-6 md:px-12'>
         <Hero />
         <About />
+        <Experience />
       </main>
     </div>
   );
