@@ -3,12 +3,125 @@ import React, { useState } from 'react';
 import { experienceData } from '../data/Data';
 
 const Experience = () => {
+  const [selected, setSelected] = useState(1);
   console.log('experience', experienceData[0]);
   return (
     <section className='text-offWhite'>
       <h1 className='font-semibold font-MarkPro text-2xl mt-10 mb-6 md:text-3xl md:mb-8 text-center md:mt-20'>
         My professional experience
       </h1>
+
+      <div className='flex gap-8'>
+        <div className='border-l flex flex-col w-1/5'>
+          <button
+            className={`${
+              selected === 1 && 'bg-secondary'
+            } p-2 hover:bg-purple`}
+            onClick={() => setSelected(experienceData[0].id)}
+          >
+            {experienceData[0].company}
+          </button>{' '}
+          <button
+            className={`${
+              selected === 2 && 'bg-secondary'
+            } p-2 hover:bg-purple`}
+            onClick={() => setSelected(experienceData[1].id)}
+          >
+            {experienceData[1].company}
+          </button>{' '}
+          <button
+            className={`${
+              selected === 3 && 'bg-secondary'
+            } p-2 hover:bg-purple`}
+            onClick={() => setSelected(experienceData[2].id)}
+          >
+            {experienceData[2].company}
+          </button>
+        </div>
+        <div className='w-4/5'>
+          {selected === 1 && (
+            <div>
+              <h2>
+                {`${experienceData[0].title} @`}
+                <span className='text-purple font-bold'>
+                  {experienceData[0].company}
+                </span>
+              </h2>
+              <ul className='grid grid-cols-2 list-disc marker:text-secondary p-8'>
+                {experienceData[0].accomplishments.map((accomplishments) => (
+                  <li key={accomplishments} className='mb-2 '>
+                    {accomplishments}
+                  </li>
+                ))}
+              </ul>
+              <div className='flex flex-wrap gap-4  p-8'>
+                {experienceData[0].stack.map((stack) => (
+                  <p
+                    key={stack}
+                    className='bg-secondary rounded-xl text-center text-offWhite px-2 py-1'
+                  >
+                    {stack}
+                  </p>
+                ))}
+              </div>
+            </div>
+          )}
+          {selected === 2 && (
+            <div>
+              <h2>
+                {`${experienceData[1].title} @`}
+                <span className='text-purple font-bold'>
+                  {experienceData[1].company}
+                </span>
+              </h2>
+              <ul className='grid grid-cols-2 list-disc marker:text-secondary p-8'>
+                {experienceData[1].accomplishments.map((accomplishments) => (
+                  <li key={accomplishments} className='mb-2 '>
+                    {accomplishments}
+                  </li>
+                ))}
+              </ul>
+              <div className='flex flex-wrap gap-4  p-8'>
+                {experienceData[1].stack.map((stack) => (
+                  <p
+                    key={stack}
+                    className='bg-secondary rounded-xl text-center text-offWhite px-2 py-1'
+                  >
+                    {stack}
+                  </p>
+                ))}
+              </div>
+            </div>
+          )}
+          {selected === 3 && (
+            <div>
+              <h2>
+                {`${experienceData[2].title} @`}
+                <span className='text-purple font-bold'>
+                  {experienceData[2].company}
+                </span>
+              </h2>
+              <ul className='grid grid-cols-2 list-disc marker:text-secondary p-8'>
+                {experienceData[2].accomplishments.map((accomplishments) => (
+                  <li key={accomplishments} className='mb-2 '>
+                    {accomplishments}
+                  </li>
+                ))}
+              </ul>
+              <div className='flex flex-wrap gap-4  p-8'>
+                {experienceData[2].stack.map((stack) => (
+                  <p
+                    key={stack}
+                    className='bg-secondary rounded-xl text-center text-offWhite px-2 py-1'
+                  >
+                    {stack}
+                  </p>
+                ))}
+              </div>
+            </div>
+          )}
+        </div>
+      </div>
     </section>
   );
 };
