@@ -11,34 +11,34 @@ const Experience = () => {
         My professional experience
       </h1>
 
-      <div className='flex gap-8'>
-        <div className='border-l flex flex-col w-1/5'>
-          <button
+      <div className='flex flex-col lg-flex-row gap-8'>
+        <div className='border-l flex flex-row lg:flex-col w-full lg:w-1/5 space-x-6 lg:space-y-6'>
+          <h4
             className={`${
               selected === 1 && 'bg-secondary'
-            } p-2 hover:bg-purple`}
+            } p-3 hover:bg-purple cursor-pointer rounded-r-3xl`}
             onClick={() => setSelected(experienceData[0].id)}
           >
             {experienceData[0].company}
-          </button>{' '}
-          <button
+          </h4>{' '}
+          <h4
             className={`${
-              selected === 2 && 'bg-secondary'
-            } p-2 hover:bg-purple`}
+              selected === 2 && 'bg-secondary '
+            } p-2 hover:bg-purple cursor-pointer rounded-r-3xl`}
             onClick={() => setSelected(experienceData[1].id)}
           >
             {experienceData[1].company}
-          </button>{' '}
-          <button
+          </h4>{' '}
+          <h4
             className={`${
               selected === 3 && 'bg-secondary'
-            } p-2 hover:bg-purple`}
+            } p-2 hover:bg-purple cursor-pointer rounded-r-3xl`}
             onClick={() => setSelected(experienceData[2].id)}
           >
             {experienceData[2].company}
-          </button>
+          </h4>
         </div>
-        <div className='w-4/5'>
+        <div className='w-full lg:w-4/5'>
           {selected === 1 && (
             <div>
               <h2>
@@ -47,7 +47,7 @@ const Experience = () => {
                   {experienceData[0].company}
                 </span>
               </h2>
-              <ul className='grid grid-cols-2 list-disc marker:text-secondary p-8'>
+              <ul className='grid grid-cols-1 lg:grid-cols-2 list-disc marker:text-secondary p-8'>
                 {experienceData[0].accomplishments.map((accomplishments) => (
                   <li key={accomplishments} className='mb-2 '>
                     {accomplishments}
@@ -74,7 +74,7 @@ const Experience = () => {
                   {experienceData[1].company}
                 </span>
               </h2>
-              <ul className='grid grid-cols-2 list-disc marker:text-secondary p-8'>
+              <ul className='grid grid-cols-1 lg:grid-cols-2 list-disc marker:text-secondary p-8'>
                 {experienceData[1].accomplishments.map((accomplishments) => (
                   <li key={accomplishments} className='mb-2 '>
                     {accomplishments}
@@ -101,7 +101,7 @@ const Experience = () => {
                   {experienceData[2].company}
                 </span>
               </h2>
-              <ul className='grid grid-cols-2 list-disc marker:text-secondary p-8'>
+              <ul className='grid grid-cols-1 lg:grid-cols-2 list-disc marker:text-secondary p-8'>
                 {experienceData[2].accomplishments.map((accomplishments) => (
                   <li key={accomplishments} className='mb-2 '>
                     {accomplishments}
