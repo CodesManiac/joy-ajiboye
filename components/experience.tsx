@@ -11,7 +11,7 @@ const Experience = () => {
         My professional experience
       </h1>
 
-      <div className='flex flex-col lg-flex-row gap-8'>
+      <div className='flex flex-col lg:flex-row gap-8'>
         <div className='border-l flex flex-row lg:flex-col w-full lg:w-1/5 space-x-6 lg:space-y-6'>
           <h4
             className={`${
@@ -47,7 +47,7 @@ const Experience = () => {
                   {experienceData[0].company}
                 </span>
               </h2>
-              <ul className='grid grid-cols-1 lg:grid-cols-2 list-disc marker:text-secondary p-8'>
+              <ul className='grid grid-cols-1 lg:grid-cols-2 lg:gap-x-16 list-disc marker:text-secondary p-8'>
                 {experienceData[0].accomplishments.map((accomplishments) => (
                   <li key={accomplishments} className='mb-2 '>
                     {accomplishments}
