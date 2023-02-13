@@ -20,6 +20,7 @@ const Home: NextPage = () => {
         <Hero />
         <About />
         <Experience />
+        <Projects />
       </main>
     </div>
   );
