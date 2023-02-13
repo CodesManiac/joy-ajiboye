@@ -3,7 +3,7 @@ import { frontendTechnologies, otherTechnologies } from '../data/Data';
 
 const About = () => {
   return (
-    <section className=' min-h-screen py-7 md:py-14 text-offWhite'>
+    <section className='font-Montserrat min-h-screen py-7 md:py-14 text-offWhite'>
       <h1 className='font-semibold text-2xl mt-10 mb-6 md:text-3xl md:mb-8 text-center md:mt-20'>
         About me
       </h1>
@@ -16,8 +16,8 @@ const About = () => {
           </p>
           <p className='mb-6'>
             {' '}
-            I have <span className='text-purple'>three</span> years of
-            experience building scalable web applications using modern
+            I have <span className='text-purple font-MarkPro'>three</span> years
+            of experience building scalable web applications using modern
             technologies.
           </p>
           <hr className='border-2 border-secondary duration-500 w-4/5 mb-4' />
@@ -25,7 +25,7 @@ const About = () => {
           <p className='text-purple'> My frontend stack includes:</p>
           <ul className='grid grid-cols-1 md:grid-cols-2 list-disc marker:text-secondary p-8'>
             {frontendTechnologies.map((tech) => (
-              <li key={tech} className='mb-2 '>
+              <li key={tech} className='font-MarkPro mb-2 '>
                 {tech}
               </li>
             ))}
@@ -38,7 +38,7 @@ const About = () => {
           </p>
           <ul className='grid grid-cols-1 md:grid-cols-2 list-disc marker:text-secondary p-8'>
             {otherTechnologies.map((tech) => (
-              <li key={tech} className='mb-2 '>
+              <li key={tech} className='font-MarkPro mb-2 '>
                 {tech}
               </li>
             ))}

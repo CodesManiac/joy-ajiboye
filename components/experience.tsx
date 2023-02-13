@@ -6,17 +6,17 @@ const Experience = () => {
   const [selected, setSelected] = useState(1);
 
   return (
-    <section className='text-offWhite'>
+    <section className='font-Montserrat text-offWhite'>
       <h1 className='font-semibold font-MarkPro text-2xl mt-10 mb-6 md:text-3xl md:mb-8 text-center md:mt-20'>
         My professional experience
       </h1>
 
       <div className='flex flex-col lg:flex-row gap-8'>
-        <div className='border-l flex flex-row lg:flex-col w-full lg:w-1/5 space-x-6 lg:space-y-6'>
+        <div className='lg:border-r-4 border-r-secondary experience-scroll  overflow-x-auto flex flex-row lg:flex-col w-full lg:w-1/5 space-x-6 lg:space-x-0  lg:space-y-6'>
           <h4
             className={`${
               selected === 1 && 'bg-secondary'
-            } p-3 hover:bg-purple cursor-pointer rounded-r-3xl`}
+            } p-2 font-MarkPro flex-none hover:bg-purple cursor-pointer rounded-r-3xl`}
             onClick={() => setSelected(experienceData[0].id)}
           >
             {experienceData[0].company}
@@ -24,7 +24,7 @@ const Experience = () => {
           <h4
             className={`${
               selected === 2 && 'bg-secondary '
-            } p-2 hover:bg-purple cursor-pointer rounded-r-3xl`}
+            } p-2 font-MarkPro flex-none hover:bg-purple cursor-pointer rounded-r-3xl`}
             onClick={() => setSelected(experienceData[1].id)}
           >
             {experienceData[1].company}
@@ -32,7 +32,7 @@ const Experience = () => {
           <h4
             className={`${
               selected === 3 && 'bg-secondary'
-            } p-2 hover:bg-purple cursor-pointer rounded-r-3xl`}
+            } p-2 font-MarkPro flex-none hover:bg-purple cursor-pointer rounded-r-3xl`}
             onClick={() => setSelected(experienceData[2].id)}
           >
             {experienceData[2].company}
@@ -41,8 +41,8 @@ const Experience = () => {
         <div className='w-full lg:w-4/5'>
           {selected === 1 && (
             <div>
-              <h2>
-                {`${experienceData[0].title} @`}
+              <h2 className='font-MarkPro'>
+                {`${experienceData[0].title} @ `}
                 <span className='text-purple font-bold'>
                   {experienceData[0].company}
                 </span>
@@ -54,11 +54,11 @@ const Experience = () => {
                   </li>
                 ))}
               </ul>
-              <div className='flex flex-wrap gap-4  p-8'>
+              <div className='flex flex-wrap gap-4 p-0 lg:p-8'>
                 {experienceData[0].stack.map((stack) => (
                   <p
                     key={stack}
-                    className='bg-secondary rounded-xl text-center text-offWhite px-2 py-1'
+                    className='bg-secondary rounded-xl text-center text-sm text-offWhite px-2 py-1'
                   >
                     {stack}
                   </p>
@@ -68,24 +68,24 @@ const Experience = () => {
           )}
           {selected === 2 && (
             <div>
-              <h2>
-                {`${experienceData[1].title} @`}
+              <h2 className='font-MarkPro'>
+                {`${experienceData[1].title} @ `}
                 <span className='text-purple font-bold'>
                   {experienceData[1].company}
                 </span>
               </h2>
-              <ul className='grid grid-cols-1 lg:grid-cols-2 list-disc marker:text-secondary p-8'>
+              <ul className='grid grid-cols-1 lg:grid-cols-2 lg:gap-x-16 list-disc marker:text-secondary p-8'>
                 {experienceData[1].accomplishments.map((accomplishments) => (
                   <li key={accomplishments} className='mb-2 '>
                     {accomplishments}
                   </li>
                 ))}
               </ul>
-              <div className='flex flex-wrap gap-4  p-8'>
+              <div className='flex flex-wrap gap-4 p-0 lg:p-8'>
                 {experienceData[1].stack.map((stack) => (
                   <p
                     key={stack}
-                    className='bg-secondary rounded-xl text-center text-offWhite px-2 py-1'
+                    className='bg-secondary rounded-xl text-center text-sm text-offWhite px-2 py-1'
                   >
                     {stack}
                   </p>
@@ -95,24 +95,24 @@ const Experience = () => {
           )}
           {selected === 3 && (
             <div>
-              <h2>
-                {`${experienceData[2].title} @`}
+              <h2 className='font-MarkPro'>
+                {`${experienceData[2].title} @ `}
                 <span className='text-purple font-bold'>
                   {experienceData[2].company}
                 </span>
               </h2>
-              <ul className='grid grid-cols-1 lg:grid-cols-2 list-disc marker:text-secondary p-8'>
+              <ul className='grid grid-cols-1 lg:grid-cols-2 lg:gap-x-16 list-disc marker:text-secondary p-8'>
                 {experienceData[2].accomplishments.map((accomplishments) => (
                   <li key={accomplishments} className='mb-2 '>
                     {accomplishments}
                   </li>
                 ))}
               </ul>
-              <div className='flex flex-wrap gap-4  p-8'>
+              <div className='flex flex-wrap gap-4 p-0 lg:p-8'>
                 {experienceData[2].stack.map((stack) => (
                   <p
                     key={stack}
-                    className='bg-secondary rounded-xl text-center text-offWhite px-2 py-1'
+                    className='bg-secondary rounded-xl text-center text-sm text-offWhite px-2 py-1'
                   >
                     {stack}
                   </p>
