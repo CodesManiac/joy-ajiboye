@@ -3,7 +3,7 @@ import React from 'react';
 const Hero = () => {
   const getURL = 'elcome';
   return (
-    <section className='font-Mo w-full md:w-2/3 pt-14'>
+    <section className='font-Montserrat w-full md:w-2/3 pt-14'>
       <h1 className='text-purple font-Montserrat text-lg md:text-xl mb-6'>
         Hi, my name is
       </h1>

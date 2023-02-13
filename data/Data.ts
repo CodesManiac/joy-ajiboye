@@ -69,7 +69,7 @@ export const experienceData: ExperienceType[] = [
                 'Collaborated with other team members.',
                 'Managed tasks using Azure DevOps.'
             ],
-        stack: ['JavaScript', 'TypeScript', 'ReactJs', 'NextJs', 'Redux', 'SASS', 'ChakraUI', 'React Testing Library', 'Jest', 'NodeJs', 'ExpressJS', 'PostgrSQL', 'Docker', 'AWS'],
+        stack: ['JavaScript', 'TypeScript', 'ReactJs', 'NextJs', 'Redux', 'SASS', 'ChakraUI', 'React Testing Library', 'Jest', 'NodeJs', 'ExpressJS', 'PostgreSQL', 'Docker', 'AWS'],
     },
     {
         id: 2,
