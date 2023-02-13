@@ -31,9 +31,7 @@ const Header = () => {
         isScrolled && 'bg-primary shadow-lg'
       } container mx-auto px-6 md:px-12 flex justify-between items-center py-6 font-Montserrat sticky`}
     >
-      <h1 className='bg-clip-text font-bold text-xl text-transparent bg-gradient-to-r from-[#ea4996] to-[#8d56f4]'>
-        JA
-      </h1>
+      <img src='/assets/logo.png' alt='JA' className='w-12' />
       <div className='hidden md:flex md:gap-5'>
         {headerData.map((data) => (
           <a
