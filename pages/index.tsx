@@ -5,6 +5,7 @@ import About from '../components/About';
 import Experience from '../components/experience';
 import Header from '../components/Header';
 import Hero from '../components/Hero';
+import Projects from '../components/projects';
 
 const Home: NextPage = () => {
   return (
