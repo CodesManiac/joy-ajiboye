@@ -16,8 +16,9 @@ const About = () => {
           </p>
           <p className='mb-6'>
             {' '}
-            I have three years of experience building scalable web applications
-            using modern technologies.
+            I have <span className='text-purple'>three</span> years of
+            experience building scalable web applications using modern
+            technologies.
           </p>
           <hr className='border-2 border-secondary duration-500 w-4/5 mb-4' />
 
