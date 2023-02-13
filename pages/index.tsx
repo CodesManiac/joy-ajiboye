@@ -1,6 +1,5 @@
 import type { NextPage } from 'next';
 import Head from 'next/head';
-import Image from 'next/image';
 import About from '../components/About';
 import Experience from '../components/experience';
 import Header from '../components/Header';
@@ -9,7 +8,7 @@ import Projects from '../components/projects';
 
 const Home: NextPage = () => {
   return (
-    <div className={`relative h-screen lg:h-[140vh] `}>
+    <div className={`relative h-screen lg:h-[140vh]`}>
       <Head>
         <title>Joy Ajiboye</title>
         <link rel='icon' href='/favicon.ico' />
