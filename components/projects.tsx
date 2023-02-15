@@ -7,7 +7,10 @@ const Projects = () => {
         Some of my works
       </h1>
       <div className=''>
-        <div></div>
+        <div>
+          <h2>Mavies</h2>
+          <div></div>
+        </div>
         <div></div>
       </div>
     </section>
