@@ -11,6 +11,14 @@ interface ExperienceType {
     accomplishments: string[];
     stack: string[]
 }
+interface ProjectType {
+    id: number;
+    title: string;
+    image: string;
+    url: string;
+    description: string;
+    stack: string[]
+}
 
 
 
@@ -101,6 +109,40 @@ export const experienceData: ExperienceType[] = [
 
             ],
         stack: ['JavaScript', 'ReactJs', 'Redux', 'Bootstrap', 'Tailwind CSS'],
+    }
+]
+export const projectsData: ProjectType[] = [
+    {
+        id: 1,
+        title: 'Saphir Development Portal',
+        description: '',
+        url: '',
+        image: '',
+        stack: []
+    },
+    {
+        id: 2,
+        title: 'Fira.ng',
+        description: '',
+        url: '',
+        image: '',
+        stack: []
+    },
+    {
+        id: 3,
+        title: 'Mavies',
+        description: '',
+        url: '',
+        image: '',
+        stack: []
+    },
+    {
+        id: 4,
+        title: 'Fira.ng',
+        description: '',
+        url: '',
+        image: '',
+        stack: []
     }
 ]
 
