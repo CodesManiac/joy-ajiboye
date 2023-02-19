@@ -124,25 +124,18 @@ export const projectsData: ProjectType[] = [
         id: 2,
         title: 'Fira.ng',
         description: '',
-        url: '',
+        url: 'https://fira.ng/',
         image: '',
-        stack: []
+        stack: ['ReactJs', 'Tailwind', 'SASS', 'Axios', 'sheet.best']
     },
     {
         id: 3,
         title: 'Mavies',
         description: '',
-        url: '',
+        url: 'https://mavies.vercel.app/',
         image: '',
-        stack: []
+        stack: ['Typescript', 'NextJs', 'Tailwind', 'Recoil', 'Firebase']
     },
-    {
-        id: 4,
-        title: 'Fira.ng',
-        description: '',
-        url: '',
-        image: '',
-        stack: []
-    }
+
 ]
 
