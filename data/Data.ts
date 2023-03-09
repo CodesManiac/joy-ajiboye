@@ -114,28 +114,81 @@ export const experienceData: ExperienceType[] = [
 export const projectsData: ProjectType[] = [
     {
         id: 1,
-        title: 'Saphir Development Portal',
-        description: '',
-        url: '',
-        image: '',
-        stack: []
-    },
-    {
+        title: 'Ruby Bot',
+        description: 'Ruby is a mental health chatbot that performs mental health assessments and connects with with support.',
+        url: 'https://ruby-bot.mhapy.com/',
+        image: '/assets/images/ruby.webp',
+        stack: ['Typescript', 'NextJs', 'Tailwind', 'Google Dialogflow']
+    }, {
         id: 2,
-        title: 'Fira.ng',
-        description: '',
-        url: 'https://fira.ng/',
-        image: '',
-        stack: ['ReactJs', 'Tailwind', 'SASS', 'Axios', 'sheet.best']
+        title: 'Ruby Payment Gateway',
+        description: 'The payment A ruby bot app that allows users to interact with a bot regarding their health',
+        url: 'https://ruby-payment.vercel.app/',
+        image: 'assets/images/ruby-payment.webp',
+        stack: ['Typescript', 'NextJs', 'Tailwind', 'Stripe', 'SASS']
     },
     {
         id: 3,
+        title: 'Fira.ng',
+        description: 'A place where job seekers and potential employeers can  meet and see if they are a right fit.',
+        url: 'https://fira.ng/',
+        image: 'assets/images/fira.webp',
+        stack: ['ReactJs', 'Tailwind', 'SASS', 'Axios', 'sheet.best']
+    },
+    {
+        id: 4,
         title: 'Mavies',
-        description: '',
+        description: 'A movie trailer streaming application',
         url: 'https://mavies.vercel.app/',
-        image: '',
+        image: 'assets/images/mavies.webp',
         stack: ['Typescript', 'NextJs', 'Tailwind', 'Recoil', 'Firebase']
     },
+    {
+        id: 5,
+        title: 'Safhir Development Portal',
+        description: 'A health providing and hospital directory application based on fhir.',
+        url: 'https://dev.safhir.io/',
+        image: 'assets/images/safhir.webp',
+        stack: ['ReactJs', 'Google OAUTH', 'SASS', 'Axios', 'AWS']
+    },
+
+    {
+        id: 6,
+        title: 'Load Connect',
+        description: 'Load connect is a logistics platform you can use to find truck owners who would help you deliver whatever you want to deliver to where every in the country at prices that are negotiable',
+        url: 'https://loading-conect.netlify.app/',
+        image: 'assets/images/load-connect.webp',
+        stack: ['ReactJS', 'SASS', 'Tailwind']
+    }, {
+        id: 7,
+        title: 'Blue Diamond Services',
+        description: 'A digital service platform that aims to empower users to pay bills, exchange airtime and more more',
+        url: 'https://bluedservices.netlify.app/',
+        image: 'assets/images/blue-d.webp',
+        stack: ['ReactJs', 'SASS', 'Redux', 'Firebase', 'Google AUth']
+    }, {
+        id: 8,
+        title: 'Primo',
+        description: 'A quick, reliable and affordable with real-time tracking delivery web application.',
+        url: 'https://bluedservices.netlify.app/',
+        image: 'assets/images/primo.webp',
+        stack: ['ReactJs', 'SASS', 'Tailwind CSS', 'Redux', 'AOS', 'Paystack']
+    },
+    {
+        id: 9,
+        title: 'QuizIt',
+        description: 'A application that provides random categories of questions to test its user.',
+        url: 'https://quizitt.netlify.app/',
+        image: 'assets/images/quizit.webp',
+        stack: ['ReactJs', 'CSS', 'Rest AP ', 'Firebase']
+    }, {
+        id: 10,
+        title: 'SDG',
+        description: 'The landing page of SDG Health Education Mobile App. Which aims to encourage people to adopt and sustain health promoting life style and practices',
+        url: 'https://sdg-ajah.netlify.app/',
+        image: 'assets/images/sdg.webp',
+        stack: ['TypeScript', 'ReactJs', 'SASS', 'Bootstrap']
+    },
+
 
 ]
-
