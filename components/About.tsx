@@ -20,6 +20,19 @@ const About = () => {
             of experience building scalable web applications using modern
             technologies.
           </p>
+          <p className='mb-6'>
+            I'm open to Job opportunities where I can contribute, learn and
+            grow. If you have a good opportunity that matches my skills and
+            experience then don't hesitate to{' '}
+            <a
+              href='mailto:joyajiboye2016@gmail.com'
+              target='_blank'
+              rel='noopener noreferrer'
+              className='text-purple font-MarkPro'
+            >
+              contact me.
+            </a>
+          </p>
           <hr className='border-2 border-secondary duration-500 w-4/5 mb-4' />
 
           <p className='text-purple'> My frontend stack includes:</p>
@@ -47,7 +60,7 @@ const About = () => {
         <div className='w-full lg:w-2/5'>
           <div className='opacity-50 hover:opacity-100 cursor-pointer grid place-content-center pb-8 lg:pb-0'>
             <img
-              src='assets/profile.jpg'
+              src='assets/images/profile.jpg'
               alt='Joy Ajiboye'
               className='w-[250px] rounded-lg'
             />

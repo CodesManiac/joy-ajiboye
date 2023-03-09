@@ -1,24 +1,37 @@
 import React from 'react';
+import { contact } from '../data/Data';
+import { FaLinkedinIn } from 'react-icons/fa';
 
 const Contact = () => {
   return (
-    <section className='font-Montserrat grid text-offWhite place-content-center place-items-center text-xl py-6'>
+    <section className='font-Montserrat grid text-offWhite place-content-center place-items-center text-xl py-8'>
       <h1 className='font-semibold font-MarkPro text-2xl mb-6 md:text-3xl'>
         Contact Me
       </h1>
-      <p className='my-2'>
-        Whether you have a question, project or just want to say hi,
+      <p className='my-4 '>
+        Whether you have a question, project or just want to say hi, Feel free
+        to contact me, I will get back to you as soon as possible!
       </p>
-      <p className='mb-2'>Feel free to contact me,</p>
-      <p className='mb-6'>I will get back to you as soon as possible!</p>
+
       <a
         href='mailto:joyajiboye2016@gmail.com'
         target='_blank'
         rel='noopener noreferrer'
-        className='py-2 px-4 border border-secondary rounded-lg font-semibold hover:-translate-y-1 hover:scale-110 hover:bg-purple hover:text-white duration-300'
+        className='py-2 px-4 border mt-4 border-secondary rounded-lg font-semibold hover:-translate-y-1 hover:scale-110 hover:bg-purple hover:text-white duration-300'
       >
         Say Hi
       </a>
+      <div>
+        <p className='my-4'>You can also reach me on:</p>
+        <div className='flex gap-4 text-center justify-center items-center'>
+          {' '}
+          {contact.map((contact: any) => (
+            <a key={contact.id} href={contact.url} className=' text-purple'>
+              {<contact.icon />}
+            </a>
+          ))}
+        </div>
+      </div>
     </section>
   );
 };
