@@ -17,10 +17,10 @@ const Home: NextPage = () => {
         <title>Joy Ajiboye</title>
         <link rel='icon' href='assets/icons/logo.ico' />
       </Head>
-      {/* <motion.div
+      <motion.div
         className='fixed h-1 bg-purple top-0 right-0 left-0 bottom-0 origin-left z-50'
         style={{ scaleX: scrollYProgress }}
-      /> */}
+      />
       <Header />
 
       <main className='container mx-auto px-6 md:px-12'>

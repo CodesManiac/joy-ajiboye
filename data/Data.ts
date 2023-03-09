@@ -154,7 +154,7 @@ export const projectsData: ProjectType[] = [
         id: 8,
         title: 'Primo',
         description: 'A quick, reliable and affordable with real-time tracking delivery web application.',
-        url: 'https://bluedservices.netlify.app/',
+        url: 'https://dev-primo.netlify.app/',
         image: 'assets/images/primo.webp',
         stack: ['ReactJs', 'SASS', 'Tailwind CSS', 'Redux', 'AOS', 'Paystack']
     },

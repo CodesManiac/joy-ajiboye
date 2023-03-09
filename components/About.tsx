@@ -9,7 +9,7 @@ const About = () => {
       animate={{ x: 0, y: 0, opacity: 1 }}
       transition={{ duration: 1, ease: 'easeOut' }}
       id='about'
-      className='font-Montserrat min-h-screen py-7 md:py-14 text-offWhite'
+      className='font-Montserrat min-h-screen py-7 md:py-14 text-offWhite mb-40 lg:mb-60'
     >
       <h1 className='font-semibold text-2xl mt-10 mb-6 md:text-3xl md:mb-8 text-center md:mt-20'>
         About me
