@@ -11,7 +11,7 @@ const Home: NextPage = () => {
     <div className={`relative h-screen lg:h-[140vh]`}>
       <Head>
         <title>Joy Ajiboye</title>
-        <link rel='icon' href='/favicon.ico' />
+        <link rel='icon' href='assets/icons/logo.ico' />
       </Head>
 
       <Header />
