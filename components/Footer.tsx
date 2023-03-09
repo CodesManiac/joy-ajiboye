@@ -6,13 +6,16 @@ const Footer = () => {
     <footer className='font-Montserrat text-sm  p-6'>
       <div className='grid place-items-center place-content-center mb-4'>
         <p>Joy Ajiboye © 2023</p>
-        <p>All Right Reserved</p>
+        <p>All Rights Reserved</p>
       </div>
-      <div className='grid'>
-        <a href='#hero' className='flex gap-2 text-purple justify-self-end'>
+      {/* <div className='grid relative'>
+        <a
+          href='#hero'
+          className='flex gap-1 text-purple text-lg semi-bold justify-self-end fixed z-50 bottom-5 right-5'
+        >
           Back to top <ArrowUp />
         </a>
-      </div>
+      </div> */}
     </footer>
   );
 };

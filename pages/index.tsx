@@ -1,3 +1,4 @@
+import { motion, useScroll } from 'framer-motion';
 import type { NextPage } from 'next';
 import Head from 'next/head';
 import About from '../components/About';
@@ -9,13 +10,17 @@ import Hero from '../components/Hero';
 import Projects from '../components/projects';
 
 const Home: NextPage = () => {
+  const { scrollYProgress } = useScroll();
   return (
     <div className={`relative h-screen lg:h-[140vh]`}>
       <Head>
         <title>Joy Ajiboye</title>
         <link rel='icon' href='assets/icons/logo.ico' />
       </Head>
-
+      {/* <motion.div
+        className='fixed h-1 bg-purple top-0 right-0 left-0 bottom-0 origin-left z-50'
+        style={{ scaleX: scrollYProgress }}
+      /> */}
       <Header />
 
       <main className='container mx-auto px-6 md:px-12'>

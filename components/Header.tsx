@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { headerData } from '../data/Data';
+import { contact, headerData } from '../data/Data';
 import { CloseCircle, Menu } from 'iconsax-react';
 
 const Header = () => {
@@ -71,6 +71,18 @@ const Header = () => {
             {data.title}
           </a>
         ))}
+
+        <div>
+          <p className='my-6'>Don't be shy, say Hi on:</p>
+          <div className='flex gap-4 text-center justify-center items-center'>
+            {' '}
+            {contact.map((contact: any) => (
+              <a key={contact.id} href={contact.url} className=' text-purple'>
+                {<contact.icon />}
+              </a>
+            ))}
+          </div>
+        </div>
       </ul>
     </header>
   );

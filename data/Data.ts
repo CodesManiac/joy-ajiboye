@@ -1,32 +1,6 @@
 import { FaLinkedinIn, FaGithub, FaTwitter } from 'react-icons/fa'
-import { IconType } from 'react-icons/lib';
-interface HeaderType {
-    id: number;
-    title: string;
-    url: string;
-    target: string;
-}
-interface ExperienceType {
-    id: number;
-    title: string;
-    company: string;
-    accomplishments: string[];
-    stack: string[]
-}
-interface ProjectType {
-    id: number;
-    title: string;
-    image: string;
-    url: string;
-    description: string;
-    stack: string[]
-}
-interface ContactType {
-    id: number;
-    title: string;
-    url: string;
-    icon: IconType;
-}
+import { GrMail } from 'react-icons/gr'
+import { HeaderType, ExperienceType, ProjectType, ContactType } from '../types'
 
 
 
@@ -67,7 +41,7 @@ export const headerData: HeaderType[] = [
     },
 ];
 
-export const frontendTechnologies: string[] = ['JavaScript', 'React.js', 'Redux/Redux toolkit', 'Chakra UI', 'Next.js', 'TypeScript', 'HTML5', 'CSS3', 'SASS', 'Tailwind CSS', 'Jest', 'React testing Library'];
+export const frontendTechnologies: string[] = ['JavaScript', 'React.js', 'Redux/Redux toolkit', 'Chakra UI', 'Next.js', 'TypeScript', 'HTML5', 'CSS3', 'SASS', 'Tailwind CSS', 'Jest', 'React Testing Library'];
 export const otherTechnologies: string[] = ['NodeJs', 'ExpressJs', 'PostgreSQL', 'AWS', 'Visual Studio Code', 'Git(Github)', 'Microsoft Teams', 'Azure Devops', 'Hostinger', 'Heroku', 'Vercel'];
 
 export const experienceData: ExperienceType[] = [
@@ -221,5 +195,10 @@ export const contact: ContactType[] = [
         title: 'Twitter',
         url: 'https://twitter.com/_CodesManiac?t=nNUzeA3u5sfAfv3816522A&s=08',
         icon: FaTwitter
+    }, {
+        id: 4,
+        title: 'E-Mail',
+        url: 'mailto:joyajiboye2016@gmail.com',
+        icon: GrMail
     },
 ]

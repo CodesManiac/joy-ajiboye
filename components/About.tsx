@@ -1,9 +1,13 @@
 import React from 'react';
 import { frontendTechnologies, otherTechnologies } from '../data/Data';
+import { motion } from 'framer-motion';
 
 const About = () => {
   return (
-    <section
+    <motion.section
+      initial={{ x: -100, y: 100, opacity: 0 }}
+      animate={{ x: 0, y: 0, opacity: 1 }}
+      transition={{ duration: 1, ease: 'easeOut' }}
       id='about'
       className='font-Montserrat min-h-screen py-7 md:py-14 text-offWhite'
     >
@@ -70,7 +74,7 @@ const About = () => {
           </div>
         </div>
       </div>
-    </section>
+    </motion.section>
   );
 };
 
