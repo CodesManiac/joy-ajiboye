@@ -14,7 +14,7 @@ const Hero = () => {
         <span className='text-purple font-MarkPro '>frontend development.</span>
       </h1>
       <a
-        href='assets/Joy_Ajiboye.pdf'
+        href='assets/Joy_Ajiboye_Resume.pdf'
         download
         className='py-2 px-4 border border-secondary rounded-lg font-semibold hover:-translate-y-1 hover:scale-110 hover:bg-purple hover:text-white duration-300'
       >

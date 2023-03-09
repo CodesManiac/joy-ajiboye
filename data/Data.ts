@@ -1,3 +1,5 @@
+import { FaLinkedinIn, FaGithub, FaTwitter } from 'react-icons/fa'
+import { IconType } from 'react-icons/lib';
 interface HeaderType {
     id: number;
     title: string;
@@ -18,6 +20,12 @@ interface ProjectType {
     url: string;
     description: string;
     stack: string[]
+}
+interface ContactType {
+    id: number;
+    title: string;
+    url: string;
+    icon: IconType;
 }
 
 
@@ -54,12 +62,12 @@ export const headerData: HeaderType[] = [
     {
         id: 5,
         title: 'View my resume',
-        url: 'https://rb.gy/3kxgib',
+        url: 'https://rb.gy/hvkflz',
         target: '_blank',
     },
 ];
 
-export const frontendTechnologies: string[] = ['JavaScript', 'React.js', 'Redux/Redux toolkit', 'Chakra UI', 'Next.js', 'TypeScript', 'HTML5', 'CSS3', 'SASS', 'Tailwind CSS', 'Jest'];
+export const frontendTechnologies: string[] = ['JavaScript', 'React.js', 'Redux/Redux toolkit', 'Chakra UI', 'Next.js', 'TypeScript', 'HTML5', 'CSS3', 'SASS', 'Tailwind CSS', 'Jest', 'React testing Library'];
 export const otherTechnologies: string[] = ['NodeJs', 'ExpressJs', 'PostgreSQL', 'AWS', 'Visual Studio Code', 'Git(Github)', 'Microsoft Teams', 'Azure Devops', 'Hostinger', 'Heroku', 'Vercel'];
 
 export const experienceData: ExperienceType[] = [
@@ -122,7 +130,7 @@ export const projectsData: ProjectType[] = [
     }, {
         id: 2,
         title: 'Ruby Payment Gateway',
-        description: 'The payment A ruby bot app that allows users to interact with a bot regarding their health',
+        description: 'The payment gateway for developers and professionals looking to use ruby bot.',
         url: 'https://ruby-payment.vercel.app/',
         image: 'assets/images/ruby-payment.webp',
         stack: ['Typescript', 'NextJs', 'Tailwind', 'Stripe', 'SASS']
@@ -130,7 +138,7 @@ export const projectsData: ProjectType[] = [
     {
         id: 3,
         title: 'Fira.ng',
-        description: 'A place where job seekers and potential employeers can  meet and see if they are a right fit.',
+        description: 'An application that connects companies and professionals, while accessing and matching high sector skills to companies.',
         url: 'https://fira.ng/',
         image: 'assets/images/fira.webp',
         stack: ['ReactJs', 'Tailwind', 'SASS', 'Axios', 'sheet.best']
@@ -138,7 +146,7 @@ export const projectsData: ProjectType[] = [
     {
         id: 4,
         title: 'Mavies',
-        description: 'A movie trailer streaming application',
+        description: 'A movie trailer streaming application.',
         url: 'https://mavies.vercel.app/',
         image: 'assets/images/mavies.webp',
         stack: ['Typescript', 'NextJs', 'Tailwind', 'Recoil', 'Firebase']
@@ -146,7 +154,7 @@ export const projectsData: ProjectType[] = [
     {
         id: 5,
         title: 'Safhir Development Portal',
-        description: 'A health providing and hospital directory application based on fhir.',
+        description: 'A health directory application based on fhir.',
         url: 'https://dev.safhir.io/',
         image: 'assets/images/safhir.webp',
         stack: ['ReactJs', 'Google OAUTH', 'SASS', 'Axios', 'AWS']
@@ -155,14 +163,14 @@ export const projectsData: ProjectType[] = [
     {
         id: 6,
         title: 'Load Connect',
-        description: 'Load connect is a logistics platform you can use to find truck owners who would help you deliver whatever you want to deliver to where every in the country at prices that are negotiable',
+        description: 'Load connect is a logistics platform you can use to find truck owners who would help you deliver whatever you want to deliver to where every in the country at prices that are negotiable.',
         url: 'https://loading-conect.netlify.app/',
         image: 'assets/images/load-connect.webp',
         stack: ['ReactJS', 'SASS', 'Tailwind']
     }, {
         id: 7,
         title: 'Blue Diamond Services',
-        description: 'A digital service platform that aims to empower users to pay bills, exchange airtime and more more',
+        description: 'A digital service platform that aims to empower users to pay bills, exchange airtime and more more.',
         url: 'https://bluedservices.netlify.app/',
         image: 'assets/images/blue-d.webp',
         stack: ['ReactJs', 'SASS', 'Redux', 'Firebase', 'Google AUth']
@@ -184,11 +192,32 @@ export const projectsData: ProjectType[] = [
     }, {
         id: 10,
         title: 'SDG',
-        description: 'The landing page of SDG Health Education Mobile App. Which aims to encourage people to adopt and sustain health promoting life style and practices',
+        description: 'The landing page of an app that to encourage people to adopt and sustain health promoting life style and practices.',
         url: 'https://sdg-ajah.netlify.app/',
         image: 'assets/images/sdg.webp',
         stack: ['TypeScript', 'ReactJs', 'SASS', 'Bootstrap']
     },
 
 
+]
+
+export const contact: ContactType[] = [
+    {
+        id: 1,
+        title: 'LinkedIn',
+        url: 'https://www.linkedin.com/in/joy-ajiboye-b8b46113b/',
+        icon: FaLinkedinIn
+    },
+    {
+        id: 2,
+        title: 'Github',
+        url: 'https://github.com/CodesManiac',
+        icon: FaGithub
+    },
+    {
+        id: 3,
+        title: 'Twitter',
+        url: 'https://twitter.com/_CodesManiac?t=nNUzeA3u5sfAfv3816522A&s=08',
+        icon: FaTwitter
+    },
 ]
