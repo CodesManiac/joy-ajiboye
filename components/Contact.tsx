@@ -1,40 +1,55 @@
-import React from 'react';
+import React, { useState } from 'react';
+import { motion } from 'framer-motion';
+import { useInView } from 'react-intersection-observer';
 import { contact } from '../data/Data';
-import { FaLinkedinIn } from 'react-icons/fa';
 
 const Contact = () => {
+  const [isInView, setIsInView] = useState(false);
+  const { ref, inView } = useInView({
+    threshold: 0.2,
+    onChange: (inView) => {
+      setIsInView(inView);
+    },
+  });
   return (
-    <section
-      id='contact'
-      className='font-Montserrat grid text-offWhite place-content-center place-items-center text-xl py-12 lg:mx-60'
-    >
-      <h1 className='font-semibold font-MarkPro text-2xl mb-6 md:text-3xl'>
-        Contact Me
-      </h1>
-      <p className='my-4 '>
-        Whether you have a question, project or just want to say hi, feel free
-        to contact me, I will get back to you as soon as possible!
-      </p>
-
-      <a
-        href='mailto:joyajiboye2016@gmail.com'
-        target='_blank'
-        rel='noopener noreferrer'
-        className='py-2 px-4 border mt-4 border-secondary rounded-lg font-semibold hover:-translate-y-1 hover:scale-110 hover:bg-purple hover:text-white duration-300'
+    <section ref={ref}>
+      <motion.div
+        initial={{ scale: 0.5 }}
+        animate={isInView ? { scale: 1 } : {}}
+        transition={{ duration: 1 }}
+        id='contact'
+        className='font-Montserrat grid text-offWhite place-content-center place-items-center text-xl py-12 lg:mx-60'
       >
-        Say Hi
-      </a>
-      <div>
-        <p className='my-6'>You can also reach me on:</p>
-        <div className='flex gap-4 text-center justify-center items-center'>
-          {' '}
-          {contact.map((contact: any) => (
-            <a key={contact.id} href={contact.url} className=' text-purple'>
-              {<contact.icon />}
-            </a>
-          ))}
+        <h1 className='font-semibold font-MarkPro text-2xl mb-6 md:text-3xl'>
+          Contact Me
+        </h1>
+        <p className='my-4 '>
+          Whether you have a question, project or just want to say hi, feel free
+          to contact me, I will get back to you as soon as possible!
+        </p>
+
+        <a
+          href='mailto:joyajiboye2016@gmail.com'
+          target='_blank'
+          rel='noopener noreferrer'
+          className='py-2 px-4 border mt-4 border-secondary rounded-lg font-semibold hover:-translate-y-1 hover:scale-110 hover:bg-purple hover:text-white duration-300'
+        >
+          Say Hi
+        </a>
+        <div>
+          <p className='my-6'>You can also reach me on:</p>
+          <div className='flex gap-4 text-center justify-center items-center'>
+            {' '}
+            {contact
+              .map((contact: any) => (
+                <a key={contact.id} href={contact.url} className=' text-purple'>
+                  {<contact.icon />}
+                </a>
+              ))
+              .slice(0, contact.length - 1)}
+          </div>
         </div>
-      </div>
+      </motion.div>
     </section>
   );
 };
