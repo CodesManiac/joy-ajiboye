@@ -3,6 +3,7 @@ import Head from 'next/head';
 import About from '../components/About';
 import Contact from '../components/Contact';
 import Experience from '../components/experience';
+import Footer from '../components/Footer';
 import Header from '../components/Header';
 import Hero from '../components/Hero';
 import Projects from '../components/projects';
@@ -24,6 +25,7 @@ const Home: NextPage = () => {
         <Projects />
         <Contact />
       </main>
+      <Footer />
     </div>
   );
 };

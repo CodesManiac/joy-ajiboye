@@ -4,12 +4,15 @@ import { FaLinkedinIn } from 'react-icons/fa';
 
 const Contact = () => {
   return (
-    <section className='font-Montserrat grid text-offWhite place-content-center place-items-center text-xl py-8'>
+    <section
+      id='contact'
+      className='font-Montserrat grid text-offWhite place-content-center place-items-center text-xl py-12 lg:mx-60'
+    >
       <h1 className='font-semibold font-MarkPro text-2xl mb-6 md:text-3xl'>
         Contact Me
       </h1>
       <p className='my-4 '>
-        Whether you have a question, project or just want to say hi, Feel free
+        Whether you have a question, project or just want to say hi, feel free
         to contact me, I will get back to you as soon as possible!
       </p>
 
@@ -22,7 +25,7 @@ const Contact = () => {
         Say Hi
       </a>
       <div>
-        <p className='my-4'>You can also reach me on:</p>
+        <p className='my-6'>You can also reach me on:</p>
         <div className='flex gap-4 text-center justify-center items-center'>
           {' '}
           {contact.map((contact: any) => (

@@ -6,7 +6,7 @@ const Experience = () => {
   const [selected, setSelected] = useState(1);
 
   return (
-    <section className='font-Montserrat text-offWhite'>
+    <section id='experience' className='font-Montserrat text-offWhite'>
       <h1 className='font-semibold font-MarkPro text-2xl mt-10 mb-6 md:text-3xl md:mb-8 text-center md:mt-20'>
         My professional experience
       </h1>
