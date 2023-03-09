@@ -1,6 +1,7 @@
 import type { NextPage } from 'next';
 import Head from 'next/head';
 import About from '../components/About';
+import Contact from '../components/Contact';
 import Experience from '../components/experience';
 import Header from '../components/Header';
 import Hero from '../components/Hero';
@@ -21,6 +22,7 @@ const Home: NextPage = () => {
         <About />
         <Experience />
         <Projects />
+        <Contact />
       </main>
     </div>
   );
