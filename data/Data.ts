@@ -34,28 +34,28 @@ export const headerData: HeaderType[] = [
     {
         id: 1,
         title: 'About',
-        url: '/',
+        url: '#about',
         target: '_parent',
 
     },
     {
         id: 2,
         title: 'Experience',
-        url: '/',
+        url: '#experience',
         target: '_parent',
 
     },
     {
         id: 3,
         title: 'Work',
-        url: '/',
+        url: '#work',
         target: '_parent',
 
     },
     {
         id: 4,
         title: 'Contact',
-        url: '/',
+        url: '#contact',
         target: '_parent',
 
     },
@@ -122,21 +122,29 @@ export const experienceData: ExperienceType[] = [
 export const projectsData: ProjectType[] = [
     {
         id: 1,
+        title: 'Safhir Development Portal',
+        description: 'A health directory application based on fhir.',
+        url: 'https://dev.safhir.io/',
+        image: 'assets/images/safhir.webp',
+        stack: ['ReactJs', 'Google OAUTH', 'SASS', 'Rest API', 'AWS']
+    },
+    {
+        id: 2,
         title: 'Ruby Bot',
         description: 'Ruby is a mental health chatbot that performs mental health assessments and connects with with support.',
         url: 'https://ruby-bot.mhapy.com/',
         image: '/assets/images/ruby.webp',
-        stack: ['Typescript', 'NextJs', 'Tailwind', 'Google Dialogflow']
+        stack: ['TypeScript', 'NextJs', 'Tailwind', 'Google Dialogflow']
     }, {
-        id: 2,
+        id: 3,
         title: 'Ruby Payment Gateway',
         description: 'The payment gateway for developers and professionals looking to use ruby bot.',
         url: 'https://ruby-payment.vercel.app/',
         image: 'assets/images/ruby-payment.webp',
-        stack: ['Typescript', 'NextJs', 'Tailwind', 'Stripe', 'SASS']
+        stack: ['TypeScript', 'NextJs', 'Tailwind', 'Stripe', 'SASS']
     },
     {
-        id: 3,
+        id: 4,
         title: 'Fira.ng',
         description: 'An application that connects companies and professionals, while accessing and matching high sector skills to companies.',
         url: 'https://fira.ng/',
@@ -144,36 +152,30 @@ export const projectsData: ProjectType[] = [
         stack: ['ReactJs', 'Tailwind', 'SASS', 'Axios', 'sheet.best']
     },
     {
-        id: 4,
+        id: 5,
         title: 'Mavies',
         description: 'A movie trailer streaming application.',
         url: 'https://mavies.vercel.app/',
         image: 'assets/images/mavies.webp',
-        stack: ['Typescript', 'NextJs', 'Tailwind', 'Recoil', 'Firebase']
+        stack: ['TypeScript', 'NextJs', 'Tailwind', 'Recoil', 'themoviedb', 'Firebase']
     },
-    {
-        id: 5,
-        title: 'Safhir Development Portal',
-        description: 'A health directory application based on fhir.',
-        url: 'https://dev.safhir.io/',
-        image: 'assets/images/safhir.webp',
-        stack: ['ReactJs', 'Google OAUTH', 'SASS', 'Axios', 'AWS']
-    },
-
     {
         id: 6,
-        title: 'Load Connect',
-        description: 'Load connect is a logistics platform you can use to find truck owners who would help you deliver whatever you want to deliver to where every in the country at prices that are negotiable.',
-        url: 'https://loading-conect.netlify.app/',
-        image: 'assets/images/load-connect.webp',
-        stack: ['ReactJS', 'SASS', 'Tailwind']
-    }, {
-        id: 7,
         title: 'Blue Diamond Services',
         description: 'A digital service platform that aims to empower users to pay bills, exchange airtime and more more.',
         url: 'https://bluedservices.netlify.app/',
         image: 'assets/images/blue-d.webp',
         stack: ['ReactJs', 'SASS', 'Redux', 'Firebase', 'Google AUth']
+    },
+
+
+    {
+        id: 7,
+        title: 'Load Connect',
+        description: 'Load connect is a logistics platform you can use to find truck owners who would help you deliver whatever you want to deliver to where every in the country at prices that are negotiable.',
+        url: 'https://loading-conect.netlify.app/',
+        image: 'assets/images/load-connect.webp',
+        stack: ['ReactJS', 'SASS', 'Tailwind']
     }, {
         id: 8,
         title: 'Primo',
@@ -188,7 +190,7 @@ export const projectsData: ProjectType[] = [
         description: 'A application that provides random categories of questions to test its user.',
         url: 'https://quizitt.netlify.app/',
         image: 'assets/images/quizit.webp',
-        stack: ['ReactJs', 'CSS', 'Rest AP ', 'Firebase']
+        stack: ['ReactJs', 'CSS', 'Rest API ', 'Firebase']
     }, {
         id: 10,
         title: 'SDG',

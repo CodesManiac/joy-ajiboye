@@ -11,11 +11,13 @@ const Project = ({ project, isImageOnLeft }: any) => {
       onMouseEnter={() => setIsHovering(true)}
       onMouseLeave={() => setIsHovering(false)}
     >
-      <h2 className='text-2xl font-bold mb-4 lg:hidden text-purple'>
-        {project.title}
-      </h2>
+      <a href={project.url}>
+        <h2 className='text-2xl font-bold mb-4 lg:hidden text-purple'>
+          {project.title}
+        </h2>
+      </a>
       <div
-        className={`w-full lg:w-1/2 h-72 lg:h-auto overflow-hidden z-10 min-w-0 ${
+        className={`w-full lg:w-1/2 h-72 lg:h-auto rounded-lg overflow-hidden z-10 min-w-0 ${
           isHovering ? 'cursor-pointer opacity-50 hover:opacity-100 ' : ''
         }`}
         onClick={() => window.open(project.url, '_blank')}
@@ -27,9 +29,11 @@ const Project = ({ project, isImageOnLeft }: any) => {
         />
       </div>
       <div className={`w-full lg:w-1/2 lg:p-8 z-50 `}>
-        <h2 className='text-2xl font-bold hidden lg:block text-purple'>
-          {project.title}
-        </h2>
+        <a href={project.url}>
+          <h2 className='text-2xl font-bold hidden lg:block text-purple'>
+            {project.title}
+          </h2>
+        </a>
         <p
           className={`lg:mt-2 text-lg rounded-lg bg-secondary p-8 z-50 -mt-20 ${
             isImageOnLeft ? 'lg:-mr-20' : 'lg:-ml-20'
