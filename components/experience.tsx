@@ -15,11 +15,11 @@ const Experience = () => {
   return (
     <section ref={ref}>
       <motion.div
-        initial={{ scale: 0.5, rotate: -180 }}
-        animate={isInView ? { scale: 1, rotate: 0 } : {}}
-        transition={{ duration: 2, ease: 'easeInOut' }}
+        initial={{ scale: 0.5 }}
+        animate={isInView ? { scale: 1 } : {}}
+        transition={{ duration: 1 }}
         id='experience'
-        className='font-Montserrat text-offWhite'
+        className='font-Montserrat text-offWhite mb-40 lg:mb-60'
       >
         <h1 className='font-semibold font-MarkPro text-2xl mt-10 mb-6 md:text-3xl md:mb-8 text-center md:mt-20'>
           My professional experience
@@ -54,7 +54,7 @@ const Experience = () => {
           </div>
           <div className='w-full lg:w-4/5'>
             {selected === 1 && (
-              <div>
+              <div className='min-h-[450px]'>
                 <h2 className='font-MarkPro'>
                   {`${experienceData[0].title} @ `}
                   <span className='text-purple font-bold'>
@@ -81,7 +81,7 @@ const Experience = () => {
               </div>
             )}
             {selected === 2 && (
-              <div>
+              <div className='min-h-[450px]'>
                 <h2 className='font-MarkPro'>
                   {`${experienceData[1].title} @ `}
                   <span className='text-purple font-bold'>
@@ -108,7 +108,7 @@ const Experience = () => {
               </div>
             )}
             {selected === 3 && (
-              <div>
+              <div className='min-h-[450px]'>
                 <h2 className='font-MarkPro'>
                   {`${experienceData[2].title} @ `}
                   <span className='text-purple font-bold'>

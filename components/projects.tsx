@@ -7,7 +7,7 @@ const Projects = () => {
   return (
     <section
       id='work'
-      className='font-Montserrat text-offWhite flex flex-col items-center justify-center min-h-screen bg-white"'
+      className='font-Montserrat text-offWhite flex flex-col items-center justify-center min-h-screen mb-40 lg:mb-60'
     >
       <h1 className='font-semibold font-MarkPro text-2xl mt-10 mb-6 md:text-3xl md:mb-8 text-center md:mt-20'>
         Some of my works
