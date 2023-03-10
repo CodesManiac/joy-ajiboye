@@ -17,7 +17,7 @@ const Experience = () => {
       <motion.div
         initial={{ scale: 0.5 }}
         animate={isInView ? { scale: 1 } : {}}
-        transition={{ duration: 1 }}
+        transition={{ duration: 2 }}
         className='font-Montserrat text-offWhite mb-40 lg:mb-60'
       >
         <h1 className='font-semibold font-MarkPro text-2xl mt-10 mb-6 md:text-3xl md:mb-8 text-center md:mt-20'>

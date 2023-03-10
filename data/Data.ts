@@ -146,7 +146,7 @@ export const projectsData: ProjectType[] = [
     {
         id: 7,
         title: 'Load Connect',
-        description: 'Load connect is a logistics platform you can use to find truck owners who would help you deliver whatever you want to deliver to where every in the country at prices that are negotiable.',
+        description: 'Load connect is a logistics platform to find truck owners who would help you deliver your products.',
         url: 'https://loading-conect.netlify.app/',
         image: 'assets/images/load-connect.webp',
         stack: ['ReactJS', 'SASS', 'Tailwind']
@@ -161,7 +161,7 @@ export const projectsData: ProjectType[] = [
     {
         id: 9,
         title: 'QuizIt',
-        description: 'A application that provides random categories of questions to test its user.',
+        description: 'An application that provides random categories of questions to test its user.',
         url: 'https://quizitt.netlify.app/',
         image: 'assets/images/quizit.webp',
         stack: ['ReactJs', 'CSS', 'Rest API ', 'Firebase']
