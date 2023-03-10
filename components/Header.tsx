@@ -77,7 +77,13 @@ const Header = () => {
           <div className='flex gap-4 text-center justify-center items-center'>
             {' '}
             {contact.map((contact: any) => (
-              <a key={contact.id} href={contact.url} className=' text-purple'>
+              <a
+                key={contact.id}
+                href={contact.url}
+                target='_blank'
+                rel='noopener noreferrer'
+                className=' text-purple'
+              >
                 {<contact.icon />}
               </a>
             ))}

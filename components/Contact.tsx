@@ -24,8 +24,19 @@ const Contact = () => {
           Contact Me
         </h1>
         <p className='my-4 '>
-          Whether you have a question, project or just want to say hi, feel free
-          to contact me, I will get back to you as soon as possible!
+          Thank you for taking the time to visit my profile. I am available for
+          both freelance and full-time oppurtunities. So, if you have any
+          questions, projects, ideas or simply want to say hello, please do not
+          hesitate to{' '}
+          <a
+            href='mailto:joyajiboye2016@gmail.com'
+            target='_blank'
+            rel='noopener noreferrer'
+            className='text-purple font-MarkPro'
+          >
+            contact me.
+          </a>{' '}
+          I respond as soon as possible!
         </p>
 
         <a
@@ -42,7 +53,13 @@ const Contact = () => {
             {' '}
             {contact
               .map((contact: any) => (
-                <a key={contact.id} href={contact.url} className=' text-purple'>
+                <a
+                  key={contact.id}
+                  href={contact.url}
+                  target='_blank'
+                  rel='noopener noreferrer'
+                  className=' text-purple'
+                >
                   {<contact.icon />}
                 </a>
               ))

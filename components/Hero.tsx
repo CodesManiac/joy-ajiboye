@@ -2,10 +2,7 @@ import React from 'react';
 
 const Hero = () => {
   return (
-    <section
-      id='hero'
-      className='font-Montserrat w-full md:w-2/3 pt-14 mb-40 lg:mb-60'
-    >
+    <section className='font-Montserrat w-full md:w-2/3 pt-14 mb-40 lg:mb-60'>
       <h1 className='text-purple font-Montserrat text-lg md:text-xl mb-6'>
         Hi, my name is
       </h1>
