@@ -3,11 +3,11 @@ import type { NextPage } from 'next';
 import Head from 'next/head';
 import About from '../components/About';
 import Contact from '../components/Contact';
-import Experience from '../components/experience';
+import Experience from '../components/Experience';
 import Footer from '../components/Footer';
 import Header from '../components/Header';
 import Hero from '../components/Hero';
-import Projects from '../components/projects';
+import Projects from '../components/Projects';
 
 const Home: NextPage = () => {
   const { scrollYProgress } = useScroll();
