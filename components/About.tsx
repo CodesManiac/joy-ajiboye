@@ -54,7 +54,7 @@ const About = () => {
 
           <p className='text-purple'>
             {' '}
-            Here are some other technologies and tools I use
+            Here are some other technologies and tools I use:
           </p>
           <ul className='grid grid-cols-1 md:grid-cols-2 list-disc marker:text-secondary p-8'>
             {otherTechnologies.map((tech) => (
