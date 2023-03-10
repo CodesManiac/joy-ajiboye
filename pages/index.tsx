@@ -15,6 +15,17 @@ const Home: NextPage = () => {
     <div className={`relative h-screen lg:h-[140vh]`}>
       <Head>
         <title>Joy Ajiboye</title>
+        <meta
+          name='description'
+          content="Joy Ajiboye's Portfolio| A curious Software Engineer who enjoys working on frontend development"
+        />
+        <meta property='og:title' content='Joy Ajiboye' />
+        <meta
+          property='og:description'
+          content="Joy Ajiboye's Portfolio| A curious Software Engineer who enjoys working on frontend development"
+        />
+        <meta property='og:url' content='https://joy-ajiboye.vercel.app/' />
+        <meta property='og:type' content='website' />
         <link rel='icon' href='assets/icons/logo.ico' />
       </Head>
       <motion.div
