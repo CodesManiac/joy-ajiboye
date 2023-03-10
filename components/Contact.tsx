@@ -36,7 +36,7 @@ const Contact = () => {
           >
             contact me.
           </a>{' '}
-          I respond as soon as possible!
+          I will respond as soon as possible!
         </p>
 
         <a
