@@ -20,7 +20,7 @@ const Experience = () => {
         transition={{ duration: 2 }}
         className='font-Montserrat text-offWhite mb-40 lg:mb-60'
       >
-        <h1 className='font-semibold font-MarkPro text-2xl mt-10 mb-6 md:text-3xl md:mb-8 text-center md:mt-20'>
+        <h1 className='font-semibold font-MarkPro text-2xl mb-6 md:text-3xl md:mb-8 text-center '>
           My professional experience
         </h1>
 

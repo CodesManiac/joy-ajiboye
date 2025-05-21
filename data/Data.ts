@@ -173,9 +173,9 @@ export const projectsData: ProjectType[] = [
     id: 2,
     title: "BizEdge App",
     description: "BizEdge is a suite of business management tools, ranging from HR, payroll, recruitment, time & attendance to task management, and many more, that simplifies and automates business processes for businesses and teams",
-    url: "https://bizedgeapp.com/",
-    image: "assets/images/bizEdge-website.webp",
-    stack: ["TypeScript","NextJs", "ReactJs", "Material UI","React-Query", "Styled Components"],
+    url: "https://web.bizedgeapp.com/",
+    image: "assets/images/web-bizedge.webp",
+    stack: ["TypeScript", "ReactJs", "Material UI","React-Query", "Styled Components"],
   },
   {
     id: 3,
