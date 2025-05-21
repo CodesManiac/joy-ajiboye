@@ -11,6 +11,7 @@ import Projects from '../components/Projects';
 
 const Home: NextPage = () => {
   const { scrollYProgress } = useScroll();
+
   return (
     <div className={`relative h-screen lg:h-[140vh]`}>
       <Head>

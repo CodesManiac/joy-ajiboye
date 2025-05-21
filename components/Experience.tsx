@@ -50,6 +50,14 @@ const Experience = () => {
             >
               {experienceData[2].company}
             </h4>
+            <h4
+              className={`${
+                selected === 4 && 'bg-secondary'
+              } p-2 font-MarkPro flex-none hover:bg-purple cursor-pointer rounded-r-3xl`}
+              onClick={() => setSelected(experienceData[3].id)}
+            >
+              {experienceData[3].company}
+            </h4>
           </div>
           <div className='w-full lg:w-4/5'>
             {selected === 1 && (
@@ -123,6 +131,33 @@ const Experience = () => {
                 </ul>
                 <div className='flex flex-wrap gap-4 p-0 lg:p-8'>
                   {experienceData[2].stack.map((stack) => (
+                    <p
+                      key={stack}
+                      className='bg-secondary rounded-xl text-center text-sm text-offWhite px-2 py-1'
+                    >
+                      {stack}
+                    </p>
+                  ))}
+                </div>
+              </div>
+            )}
+            {selected === 4 && (
+              <div className='min-h-[450px]'>
+                <h2 className='font-MarkPro'>
+                  {`${experienceData[3].title} @ `}
+                  <span className='text-purple font-bold'>
+                    {experienceData[3].company}
+                  </span>
+                </h2>
+                <ul className='grid grid-cols-1 lg:grid-cols-2 lg:gap-x-16 list-disc marker:text-secondary p-8'>
+                  {experienceData[3].accomplishments.map((accomplishments) => (
+                    <li key={accomplishments} className='mb-2 '>
+                      {accomplishments}
+                    </li>
+                  ))}
+                </ul>
+                <div className='flex flex-wrap gap-4 p-0 lg:p-8'>
+                  {experienceData[3].stack.map((stack) => (
                     <p
                       key={stack}
                       className='bg-secondary rounded-xl text-center text-sm text-offWhite px-2 py-1'

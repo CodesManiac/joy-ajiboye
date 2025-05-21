@@ -29,7 +29,7 @@ const Contact = () => {
           questions, projects, ideas or simply want to say hello, please do not
           hesitate to{' '}
           <a
-            href='mailto:joyajiboye2016@gmail.com'
+            href='mailto:joyajiboye2022@gmail.com'
             target='_blank'
             rel='noopener noreferrer'
             className='text-purple font-MarkPro'
@@ -40,7 +40,7 @@ const Contact = () => {
         </p>
 
         <a
-          href='mailto:joyajiboye2016@gmail.com'
+          href='mailto:joyajiboye2022@gmail.com'
           target='_blank'
           rel='noopener noreferrer'
           className='py-2 px-4 border mt-4 border-secondary rounded-lg font-semibold hover:-translate-y-1 hover:scale-110 hover:bg-purple hover:text-white duration-300'
