@@ -4,7 +4,7 @@ import { ArrowUp } from 'iconsax-react';
 
 const Footer = () => {
   const [isVisible, setIsVisible] = useState(false);
-
+  const currentYear = new Date().getFullYear();
   const toggleVisibility = () => {
     if (window.pageYOffset > 100) {
       setIsVisible(true);
@@ -30,7 +30,7 @@ const Footer = () => {
   return (
     <footer className='font-Montserrat text-sm  p-6'>
       <div className='grid place-items-center place-content-center mb-4'>
-        <p>Joy Ajiboye © 2023</p>
+        <p>Joy Ajiboye © {currentYear}</p>
         <p>All Rights Reserved</p>
       </div>
       {isVisible ? (
@@ -41,7 +41,7 @@ const Footer = () => {
           >
             <span className='hidden lg:flex'> Back to top</span>{' '}
             <span className='bg-white rounded-lg lg:rounded-none lg:bg-transparent'>
-              <ArrowUp />
+              <ArrowUp size={24} />
             </span>
           </button>
         </div>
