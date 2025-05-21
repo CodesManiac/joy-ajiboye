@@ -9,13 +9,13 @@ const About = () => {
       animate={{ x: 0, y: 0, opacity: 1 }}
       transition={{ duration: 1, ease: "easeOut" }}
       id="about"
-      className="font-Montserrat min-h-screen py-7 md:py-14 text-offWhite mb-40 lg:mb-60"
+      className="font-Montserrat min-h-screen  text-offWhite mb-40 lg:mb-60"
     >
       <h1 className="font-semibold text-2xl mt-10 mb-6 md:text-3xl md:mb-8 text-center md:mt-20">
         About me
       </h1>
       <div className="flex flex-col-reverse lg:flex-row justify-between py-10">
-        <div className="w-full lg:w-3/5">
+        <div className="w-full">
           <p className="mb-6">
             I'm a dedicated Software Engineer with over
             <span className="text-purple font-MarkPro"> 5 years</span> of
