@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { ProjectType } from '../types';
+import { motion } from 'framer-motion';
 
 const Project = ({
   project,
@@ -9,9 +10,23 @@ const Project = ({
   isImageOnLeft: boolean;
 }) => {
   const [isHovering, setIsHovering] = useState(false);
+  
+  const projectVariants = {
+    hidden: { opacity: 0, y: 50 },
+    visible: { 
+      opacity: 1, 
+      y: 0,
+      transition: { duration: 0.6 }
+    }
+  };
 
   return (
-    <div>
+    <motion.div
+      initial="hidden"
+      whileInView="visible"
+      viewport={{ once: true, amount: 0.2 }}
+      variants={projectVariants}
+    >
       <div
         className={`flex flex-col justify-center items-center w-full py-8 px-4 lg:px-16 ${
           isImageOnLeft ? 'lg:flex-row-reverse' : 'lg:flex-row'
@@ -24,18 +39,20 @@ const Project = ({
             {project.title}
           </h2>
         </a>
-        <div
+        <motion.div
           className={`w-full lg:w-1/2 h-72 lg:h-auto rounded-lg overflow-hidden z-10 min-w-0 ${
             isHovering ? 'cursor-pointer opacity-50 hover:opacity-100 ' : ''
           }`}
           onClick={() => window.open(project.url, '_blank')}
+          whileHover={{ scale: 1.02 }}
+          transition={{ type: "spring", stiffness: 300 }}
         >
           <img
             className=' object-cover w-full h-full '
             src={project.image}
             alt={project.title}
           />
-        </div>
+        </motion.div>
         <div className={`w-full lg:w-1/2 lg:p-8 z-30 `}>
           <a href={project.url}>
             <h2 className='text-2xl font-bold hidden lg:block text-purple'>
@@ -62,17 +79,19 @@ const Project = ({
               ))}
             </ul>
           </div>
-          <a
+          <motion.a
             href={project.url}
             target='_blank'
             rel='noopener noreferrer'
-            className=' py-2 px-4 border border-secondary rounded-lg font-semibold hover:-translate-y-1 hover:scale-110 hover:bg-purple hover:text-white duration-300'
+            className='py-2 px-4 border border-secondary rounded-lg font-semibold hover:bg-purple hover:text-white duration-300 inline-block focus:outline-none focus:ring-2 focus:ring-secondary focus:ring-offset-2 focus:ring-offset-background'
+            whileHover={{ scale: 1.1, y: -5 }}
+            transition={{ type: "spring", stiffness: 400 }}
           >
             View project
-          </a>
+          </motion.a>
         </div>
       </div>
-    </div>
+    </motion.div>
   );
 };
 
