@@ -39,32 +39,45 @@ const Contact = () => {
           I will respond as soon as possible!
         </p>
 
-        <a
+        <motion.a
           href='mailto:joyajiboye2022@gmail.com'
           target='_blank'
           rel='noopener noreferrer'
-          className='py-2 px-4 border mt-4 border-secondary rounded-lg font-semibold hover:-translate-y-1 hover:scale-110 hover:bg-purple hover:text-white duration-300'
+          className='py-2 px-4 border mt-4 border-secondary rounded-lg font-semibold hover:bg-purple hover:text-white duration-300 focus:outline-none focus:ring-2 focus:ring-secondary focus:ring-offset-2 focus:ring-offset-background'
+          whileHover={{ scale: 1.1, y: -5 }}
+          whileTap={{ scale: 0.95 }}
+          transition={{ type: "spring", stiffness: 400 }}
         >
           Say Hi
-        </a>
+        </motion.a>
         <div>
           <p className='my-6'>You can also reach me on:</p>
-          <div className='flex gap-4 text-center justify-center items-center'>
+          <motion.div 
+            className='flex gap-4 text-center justify-center items-center'
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            transition={{ staggerChildren: 0.2, delayChildren: 0.3 }}
+          >
             {' '}
             {contact
               .map((contact: any) => (
-                <a
+                <motion.a
                   key={contact.id}
                   href={contact.url}
                   target='_blank'
                   rel='noopener noreferrer'
-                  className=' text-purple'
+                  className='text-purple'
+                  whileHover={{ scale: 1.2, color: "#8A2BE2" }}
+                  whileTap={{ scale: 0.9 }}
+                  initial={{ opacity: 0, y: 20 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  transition={{ duration: 0.3 }}
                 >
                   {<contact.icon />}
-                </a>
+                </motion.a>
               ))
               .slice(0, contact.length - 1)}
-          </div>
+          </motion.div>
         </div>
       </motion.div>
     </section>
