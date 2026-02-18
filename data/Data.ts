@@ -30,7 +30,8 @@ export const headerData: HeaderType[] = [
   {
     id: 5,
     title: "View my resume",
-    url: "https://rb.gy/b2mcok",
+    // url: "https://rb.gy/b2mcok",
+    url: "https://rb.gy/8d5nfi",
     target: "_blank",
   },
 ];
@@ -72,11 +73,12 @@ export const experienceData: ExperienceType[] = [
     title: "Frontend Developer",
     company: "Torilo",
     accomplishments: [
+      "Contributed to frontend development for BizEdge V2, an enterprise HR & business management SaaS platform used for People Management, Payroll, Shift & Rota, Time & Attendance, Recruitment, and Performance Management.",
       "Managed the in-house app for data and access requests in BizEdge, improving efficiency by 30%",
-      "Contributed to BizEdge development, solving business challenges and enhancing user satisfaction by 25%.",
+      "Refactored legacy code, improving performance, maintainability, and developer experience.",
       "Maintained and enhanced the company website for marketing needs, resulting in a 20% increase in web traffic.",
       "Collaborate with designers and backend developers to deliver seamless user experiences.",
-      "Engaged in regular alignment meetings with CTO and MD to ensure project goals were met.",
+      "Engaged directly with CTO and MD to ensure feature delivery and architectural alignment.",
     ],
     stack: [
       "JavaScript",
@@ -163,6 +165,31 @@ export const experienceData: ExperienceType[] = [
 export const projectsData: ProjectType[] = [
   {
     id: 1,
+    title: "BizEdge V2",
+    description: "BizEdge V2 is an enhanced version of the BizEdge platform — a comprehensive HR and business management SaaS solution that enables enterprises to manage their entire workforce and operations efficiently.",
+    url: "https://apps.bizedgeapp.com/onboarding",
+    image: "assets/images/bizedge-v2.webp",
+    stack: ["TypeScript", "React 18", "Redux Toolkit", "RTK Query", "Tailwind CSS", "Radix UI", "Formik", "Yup", "Storybook"]
+  },
+  {
+    id: 2,
+    title: "BizEdge App",
+    description: "BizEdge App is a suite of business management tools, including HR, payroll, recruitment, time & attendance, and task management, designed to simplify and automate business processes for organizations and teams.",
+    url: "https://web.bizedgeapp.com/",
+    image: "assets/images/web-bizedge.webp",
+    stack: ["TypeScript", "React", "Material UI", "React Query", "Styled Components"],
+  },
+
+  {
+    id: 3,
+    title: "MyEdge Task App",
+    description: "MyEdge Task App is a comprehensive task management module that allows employees and teams to efficiently create, assign, track, and complete tasks. It provides a seamless, self-service experience with real-time updates, notifications, and performance tracking, helping organizations improve productivity and workflow visibility.",
+    url: "https://my.bizedgeapp.com/tasks",
+    image: "assets/images/task-app.webp",
+    stack: ["ReactJs", "Material UI", "React Query"],
+  },
+  {
+    id: 4,
     title: "BizEdge Website",
     description: "The website of BizEdge, a suite of business management tools, ranging from HR, payroll, recruitment, time & attendance to task management, and many more, that simplifies and automates business processes for businesses and teams",
     url: "https://bizedgeapp.com/",
@@ -170,57 +197,41 @@ export const projectsData: ProjectType[] = [
     stack: ["TypeScript","NextJs", "ReactJs", "Material UI","Tailwind CSS"],
   },
   {
-    id: 2,
-    title: "BizEdge App",
-    description: "BizEdge is a suite of business management tools, ranging from HR, payroll, recruitment, time & attendance to task management, and many more, that simplifies and automates business processes for businesses and teams",
-    url: "https://web.bizedgeapp.com/",
-    image: "assets/images/web-bizedge.webp",
-    stack: ["TypeScript", "ReactJs", "Material UI","React-Query", "Styled Components"],
-  },
-  {
-    id: 3,
-    title: "MyEdge Task App",
-    description: " features that manage employee information that helps achieve a seamless and personalised self-service experience",
-    url: "https://my.bizedgeapp.com/tasks",
-    image: "assets/images/task-app.webp",
-    stack: ["ReactJs", "Material UI", "React Query"],
-  },
-  {
-    id: 3,
+    id: 5,
     title: "MyEdge App",
-    description: " features that manage employee information that helps achieve a seamless and personalised self-service experience",
+    description: "MyEdge App is the employee-facing platform of BizEdge, providing a seamless self-service experience. Employees can access tasks, view schedules, manage attendance, track performance, and interact with company updates in real-time. The app ensures that all workflows set up and monitored on BizEdge are efficiently available to employees, enhancing engagement, transparency, and productivity.",
     url: "https://my.bizedgeapp.com/",
     image: "assets/images/myedge.webp",
     stack: ["ReactJs", "Material UI", "React-Query", "Socket-io","FreshChat"],
   },
   {
-    id: 1,
+    id: 6,
     title: "Safhir Development Portal",
     description: "A health directory application based on fhir.",
     url: "https://dev.safhir.io/",
     image: "assets/images/safhir.webp",
     stack: ["ReactJs", "Google OAUTH", "SASS", "Rest API", "AWS"],
   },
+  // {
+  //   id: 2,
+  //   title: "Ruby Bot",
+  //   description:
+  //     "Ruby is a mental health chatbot that performs mental health assessments and connects with with support.",
+  //   url: "https://ruby-bot.mhapy.com/",
+  //   image: "/assets/images/ruby.webp",
+  //   stack: ["TypeScript", "NextJs", "Tailwind", "Google Dialogflow"],
+  // },
+  // {
+  //   id: 3,
+  //   title: "Ruby Payment Gateway",
+  //   description:
+  //     "The payment gateway for developers and professionals looking to use ruby bot.",
+  //   url: "https://ruby-payment.vercel.app/",
+  //   image: "assets/images/ruby-payment.webp",
+  //   stack: ["TypeScript", "NextJs", "Tailwind", "Stripe", "SASS"],
+  // },
   {
-    id: 2,
-    title: "Ruby Bot",
-    description:
-      "Ruby is a mental health chatbot that performs mental health assessments and connects with with support.",
-    url: "https://ruby-bot.mhapy.com/",
-    image: "/assets/images/ruby.webp",
-    stack: ["TypeScript", "NextJs", "Tailwind", "Google Dialogflow"],
-  },
-  {
-    id: 3,
-    title: "Ruby Payment Gateway",
-    description:
-      "The payment gateway for developers and professionals looking to use ruby bot.",
-    url: "https://ruby-payment.vercel.app/",
-    image: "assets/images/ruby-payment.webp",
-    stack: ["TypeScript", "NextJs", "Tailwind", "Stripe", "SASS"],
-  },
-  {
-    id: 4,
+    id: 7,
     title: "Fira.ng",
     description:
       "An application that connects companies and professionals, while accessing and matching high sector skills to companies.",
@@ -229,7 +240,7 @@ export const projectsData: ProjectType[] = [
     stack: ["ReactJs", "Tailwind", "SASS", "Axios", "sheet.best"],
   },
   {
-    id: 5,
+    id: 8,
     title: "Mavies",
     description: "A movie trailer streaming application.",
     url: "https://mavies.vercel.app/",
@@ -243,34 +254,34 @@ export const projectsData: ProjectType[] = [
       "Firebase",
     ],
   },
-  {
-    id: 6,
-    title: "Blue Diamond Services",
-    description:
-      "A digital service platform that aims to empower users to pay bills, exchange airtime and more more.",
-    url: "https://bluedservices.netlify.app/",
-    image: "assets/images/blue-d.webp",
-    stack: ["ReactJs", "SASS", "Redux", "Firebase", "Google AUth"],
-  },
+  // {
+  //   id: 6,
+  //   title: "Blue Diamond Services",
+  //   description:
+  //     "A digital service platform that aims to empower users to pay bills, exchange airtime and more more.",
+  //   url: "https://bluedservices.netlify.app/",
+  //   image: "assets/images/blue-d.webp",
+  //   stack: ["ReactJs", "SASS", "Redux", "Firebase", "Google AUth"],
+  // },
 
-  {
-    id: 7,
-    title: "Load Connect",
-    description:
-      "Load connect is a logistics platform to find truck owners who would help you deliver your products.",
-    url: "https://loading-conect.netlify.app/",
-    image: "assets/images/load-connect.webp",
-    stack: ["ReactJS", "SASS", "Tailwind"],
-  },
-  {
-    id: 8,
-    title: "Primo",
-    description:
-      "A quick, reliable and affordable with real-time tracking delivery web application.",
-    url: "https://dev-primo.netlify.app/",
-    image: "assets/images/primo.webp",
-    stack: ["ReactJs", "SASS", "Tailwind CSS", "Redux", "AOS", "Paystack"],
-  },
+  // {
+  //   id: 7,
+  //   title: "Load Connect",
+  //   description:
+  //     "Load connect is a logistics platform to find truck owners who would help you deliver your products.",
+  //   url: "https://loading-conect.netlify.app/",
+  //   image: "assets/images/load-connect.webp",
+  //   stack: ["ReactJS", "SASS", "Tailwind"],
+  // },
+  // {
+  //   id: 8,
+  //   title: "Primo",
+  //   description:
+  //     "A quick, reliable and affordable with real-time tracking delivery web application.",
+  //   url: "https://dev-primo.netlify.app/",
+  //   image: "assets/images/primo.webp",
+  //   stack: ["ReactJs", "SASS", "Tailwind CSS", "Redux", "AOS", "Paystack"],
+  // },
   // {
   //     id: 9,
   //     title: 'QuizIt',
@@ -279,15 +290,15 @@ export const projectsData: ProjectType[] = [
   //     image: 'assets/images/quizit.webp',
   //     stack: ['ReactJs', 'CSS', 'Rest API ', 'Firebase']
   // },
-  {
-    id: 9,
-    title: "SDG",
-    description:
-      "The landing page of an app that to encourage people to adopt and sustain health promoting life style and practices.",
-    url: "https://sdg-ajah.netlify.app/",
-    image: "assets/images/sdg.webp",
-    stack: ["TypeScript", "ReactJs", "SASS", "Bootstrap"],
-  },
+  // {
+  //   id: 9,
+  //   title: "SDG",
+  //   description:
+  //     "The landing page of an app that to encourage people to adopt and sustain health promoting life style and practices.",
+  //   url: "https://sdg-ajah.netlify.app/",
+  //   image: "assets/images/sdg.webp",
+  //   stack: ["TypeScript", "ReactJs", "SASS", "Bootstrap"],
+  // },
 ];
 
 export const contact: ContactType[] = [
