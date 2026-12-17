@@ -1,5 +1,5 @@
 import React from "react";
-import { frontendTechnologies, otherTechnologies } from "../data/Data";
+import { skillCategories } from "../data/Data";
 import { motion } from "framer-motion";
 
 const About = () => {
@@ -23,7 +23,7 @@ const About = () => {
       transition: { duration: 0.6 }
     }
   };
-  
+
   return (
     <motion.section
       variants={containerVariants}
@@ -31,108 +31,55 @@ const About = () => {
       whileInView="visible"
       viewport={{ once: true }}
       id="about"
-      className="font-Montserrat min-h-screen text-offWhite mb-40 lg:mb-60"
+      className="font-Montserrat text-offWhite mb-16 lg:mb-24"
     >
-      <motion.h1 
+      <motion.h2
         variants={itemVariants}
         className="font-semibold text-2xl mt-10 mb-6 md:text-3xl md:mb-8 text-center md:mt-20"
       >
         About me
-      </motion.h1>
-      <div className="flex flex-col-reverse lg:flex-row justify-between py-10">
-        <motion.div 
-          variants={containerVariants}
-          className="w-full">
-          <motion.p 
-            variants={itemVariants}
-            className="mb-6"
-          >
-            I'm a dedicated Software Engineer with over
-            <span className="text-purple font-MarkPro"> 5 years</span> of
-            experience, specializing in frontend development to create
-            impactful, user-focused applications. My expertise lies in building
-            scalable, high-performance web applications using modern
-            technologies like React, Next.js, and TypeScript.
+      </motion.h2>
+      <div className="py-10">
+        <motion.div variants={containerVariants} className="w-full">
+          <motion.p variants={itemVariants} className="mb-6">
+            I&apos;m a Software Engineer with over 6 years of professional experience building scalable, accessible and user-focused applications. I specialize in frontend engineering, working primarily with React, Next.js and TypeScript to translate complex business requirements into intuitive digital experiences.
           </motion.p>
 
-          <motion.p 
-            variants={itemVariants}
-            className="mb-6"
-          >
-            Currently, I'm a Frontend Engineer with Torilo, where I
-            contribute to delivering innovative business solutions. I've helped improve 
-            efficiency by 30% and enhanced user satisfaction by 25% through thoughtful 
-            application development and user experience optimization.
+          <motion.p variants={itemVariants} className="mb-6">
+            Throughout my career, I&apos;ve worked across enterprise SaaS, workforce management, e-commerce, healthcare and AI-powered applications. My technical interests extend beyond frontend development into software architecture, backend development and AI application engineering. Most recently, I built KimabuPilot, an AI-powered HR assistant that combines natural language interaction, workforce analytics and company policy retrieval.
           </motion.p>
 
-          <motion.div 
-            variants={itemVariants}
-            className="mb-8"
+          <motion.p variants={itemVariants} className="mb-8">
+            Beyond engineering, I&apos;m passionate about community building, mentorship and knowledge sharing. As the founder of CodesCraft Community, a mentor and a speaker, I enjoy creating opportunities for developers to learn, connect and grow. I&apos;ve also shared my knowledge and experiences through the DevInsights Podcast.
+          </motion.p>
+
+          <motion.div
+            variants={containerVariants}
+            className="flex flex-wrap justify-center gap-5"
           >
-            <motion.h3 
-              variants={itemVariants}
-              className="text-purple font-MarkPro text-xl mb-4"
-            >Community Leadership & Speaking</motion.h3>
-            <p className="mb-4">
-              As a seasoned speaker, I've organized tech events, moderated panels,
-              and shared insights at virtual and physical events, including my
-              first in-person talk in November 2024. I'm passionate about knowledge
-              sharing and helping others grow in their tech careers.
-            </p>
-            <p className="mb-4">
-              I'm the Founder of <span className="text-purple font-MarkPro">CodesCraft Community</span>, 
-              where I guide aspiring developers through skill-building and career growth. 
-              Additionally, I host the 
-              <a
-                href="https://open.spotify.com/show/6XQeCiFQjc6T2LT7nf1oW4"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-purple font-MarkPro underline hover:no-underline"
-              > DevInsights Podcast</a>, 
-              where I share practical advice, strategies, and insights to help
-              developers thrive in tech.
-            </p>
+            {skillCategories.map((category) => (
+              <motion.div
+                key={category.id}
+                variants={itemVariants}
+                className="w-full rounded-xl bg-secondary/40 p-6 sm:w-[calc((100%-1.25rem)/2)] xl:w-[calc((100%-2.5rem)/3)]"
+              >
+                <motion.h3
+                  variants={itemVariants}
+                  className="font-MarkPro text-xl text-purple-light mb-4"
+                >
+                  {category.title}
+                </motion.h3>
+                <ul className="list-disc space-y-2 pl-6 marker:text-purple-light">
+                  {category.skills.map((skill) => (
+                    <li key={skill} className="font-MarkPro text-sm md:text-base">
+                      {skill}
+                    </li>
+                  ))}
+                </ul>
+              </motion.div>
+            ))}
           </motion.div>
-
-          <p className="mb-6">
-            My mission is to craft solutions that enhance user experiences, 
-            drive business value, and inspire others to succeed. I believe in 
-            the power of community, continuous learning, and sharing knowledge 
-            to elevate the entire tech ecosystem.
-          </p>
-          
-          <p className="mb-6">
-            If you have a role that aligns with my experience or are interested
-            in collaboration,
-            <a
-              href="mailto:joyajiboye2022@gmail.com"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-purple font-MarkPro underline hover:no-underline"
-            > let's connect!</a>
-          </p>
-          <hr className="border-2 border-secondary duration-500 w-4/5 mb-6" />
-
-          <h3 className="text-purple font-MarkPro text-xl mb-4">Frontend Technologies</h3>
-          <ul className="grid grid-cols-1 md:grid-cols-2 list-disc marker:text-secondary p-8">
-            {frontendTechnologies.map((tech) => (
-              <li key={tech} className="font-MarkPro mb-2 ">
-                {tech}
-              </li>
-            ))}
-          </ul>
-          <hr className="border-2 border-secondary duration-500 w-4/5 mb-6" />
-
-          <h3 className="text-purple font-MarkPro text-xl mb-4">Other Technologies & Tools</h3>
-          <ul className="grid grid-cols-1 md:grid-cols-2 list-disc marker:text-secondary p-8">
-            {otherTechnologies.map((tech) => (
-              <li key={tech} className="font-MarkPro mb-2">
-                {tech}
-              </li>
-            ))}
-          </ul>
         </motion.div>
-       
       </div>
     </motion.section>
   );

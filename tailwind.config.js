@@ -10,6 +10,7 @@ module.exports = {
       primary: '#060d20',
       secondary: '#2C394B',
       purple: '#8E05C2',
+      'purple-light': '#C49AF0',
       dark: '#1b1b1b',
       white: '#ffffff',
       offWhite: '#ccdef6',
