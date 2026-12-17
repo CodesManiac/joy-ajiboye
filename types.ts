@@ -10,16 +10,38 @@ export interface ExperienceType {
     id: number;
     title: string;
     company: string;
+    period: string;
     accomplishments: string[];
+    note?: string;
     stack: string[]
 }
-export interface ProjectType {
+export interface SkillCategoryType {
     id: number;
     title: string;
-    image: string;
+    skills: string[];
+}
+export type ProjectCategory = 'Professional' | 'Personal';
+
+export interface ProjectLink {
+    label: string;
     url: string;
+}
+
+export interface ProjectType {
+    id: number;
+    category: ProjectCategory;
+    title: string;
+    meta?: string;
+    image: string;
+    imageAlt: string;
+    width: number;
+    height: number;
     description: string;
-    stack: string[]
+    details?: string[];
+    note?: string;
+    stack: string[];
+    primaryLink: ProjectLink;
+    secondaryLink?: ProjectLink;
 }
 export interface ContactType {
     id: number;

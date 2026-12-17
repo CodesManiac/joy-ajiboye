@@ -1,11 +1,12 @@
 import React, { useState, useEffect } from 'react';
-import { motion, AnimatePresence } from 'framer-motion';
+import { motion, AnimatePresence, useReducedMotion } from 'framer-motion';
 import { ArrowUp } from 'iconsax-react';
 
 const Footer = () => {
   const [isVisible, setIsVisible] = useState(false);
+  const shouldReduceMotion = useReducedMotion();
   const currentYear = new Date().getFullYear();
-  
+
   const toggleVisibility = () => {
     if (window.pageYOffset > 100) {
       setIsVisible(true);
@@ -17,12 +18,12 @@ const Footer = () => {
   const scrollToTop = () => {
     window.scrollTo({
       top: 0,
-      behavior: 'smooth',
+      behavior: shouldReduceMotion ? 'auto' : 'smooth',
     });
   };
 
   useEffect(() => {
-    window.addEventListener('scroll', toggleVisibility);
+    window.addEventListener('scroll', toggleVisibility, { passive: true });
 
     return () => {
       window.removeEventListener('scroll', toggleVisibility);
@@ -43,7 +44,7 @@ const Footer = () => {
         transition={{ duration: 0.5 }}
       >
         <motion.p
-          whileHover={{ scale: 1.05, color: "#8A2BE2" }}
+          whileHover={{ scale: 1.05, color: "#C49AF0" }}
           transition={{ type: "spring", stiffness: 300 }}
         >
           Joy Ajiboye © {currentYear}
@@ -61,7 +62,9 @@ const Footer = () => {
         {isVisible && (
           <div className='grid relative'>
             <motion.button
-              className='flex gap-1 text-purple text-lg semi-bold justify-self-end fixed z-50 bottom-5 right-5'
+              type='button'
+              aria-label='Back to top'
+              className='text-purple-light text-lg justify-self-end fixed z-50 bottom-5 right-5 rounded-lg focus:outline-none focus:ring-2 focus:ring-purple-light focus:ring-offset-2 focus:ring-offset-primary'
               onClick={scrollToTop}
               initial={{ y: 100, opacity: 0 }}
               animate={{ y: 0, opacity: 1 }}
@@ -72,15 +75,15 @@ const Footer = () => {
             >
               <motion.span 
                 className='hidden lg:flex'
-                animate={{ x: [0, -5, 0] }}
-                transition={{ repeat: Infinity, duration: 1.5 }}
+                animate={shouldReduceMotion ? undefined : { x: [0, -5, 0] }}
+                transition={shouldReduceMotion ? undefined : { repeat: Infinity, duration: 1.5 }}
               > 
                 Back to top
               </motion.span>{' '}
               <motion.span 
                 className='bg-white rounded-lg lg:rounded-none lg:bg-transparent'
-                animate={{ y: [0, -5, 0] }}
-                transition={{ repeat: Infinity, duration: 1 }}
+                animate={shouldReduceMotion ? undefined : { y: [0, -5, 0] }}
+                transition={shouldReduceMotion ? undefined : { repeat: Infinity, duration: 1 }}
               >
                 <ArrowUp size={24} />
               </motion.span>

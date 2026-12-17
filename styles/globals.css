@@ -1,26 +1,79 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap');
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
-@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap');
 @font-face {
     font-family: "Mark Pro";
-    src: url("../public/fonts/MarkPro-Heavy.woff") format("woff");
+    src: url("/fonts/MarkPro-Heavy.woff") format("woff");
     font-weight: 900;
     font-style: normal;
     font-display: swap;
   }
 @layer base{
+    html{
+        overflow-x: hidden;
+    }
     body{
-        
-        @apply  bg-primary text-white !scrollbar-thin !scrollbar-track-transparent !scrollbar-thumb-secondary;
+        @apply bg-primary text-white overflow-x-hidden !scrollbar-thin !scrollbar-track-transparent !scrollbar-thumb-secondary;
     }
     header {
-        @apply fixed top-0 z-30 flex w-full items-center justify-between px-4 py-4 transition-all lg:px-10 lg:py-6;
+        @apply fixed left-0 right-0 top-0 z-40 w-full transition-all;
       }
+    [id] {
+        scroll-margin-top: 6rem;
+    }
+    :focus-visible {
+        outline: 2px solid theme('colors.purple-light');
+        outline-offset: 2px;
+    }
 }
 @layer components {
   .experience-scroll{
     @apply !scrollbar-thin !scrollbar-track-transparent !scrollbar-thumb-secondary;
+  }
+  .project-image::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-color: theme('colors.primary');
+    opacity: 0.5;
+    pointer-events: none;
+    transition: opacity 300ms ease;
+  }
+  .project-image:hover,
+  .project-image:focus-visible {
+    z-index: 20;
+  }
+  .project-image:hover::after,
+  .project-image:focus-visible::after {
+    opacity: 0;
+  }
+}
+
+@media (hover: none), (pointer: coarse) {
+  .project-image::after,
+  .project-image:hover::after,
+  .project-image:focus-visible::after {
+    opacity: 0;
+  }
+  .project-image,
+  .project-image:hover,
+  .project-image:focus-visible {
+    z-index: 10;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
   }
 }
